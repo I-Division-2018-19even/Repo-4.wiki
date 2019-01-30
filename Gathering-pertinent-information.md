@@ -9,13 +9,53 @@ There is a need for an innovative useless machine as an entertainment source in 
 
 ## INTRODUCTION
 
-A useless machine is a device which has a function but no direct purpose. It may be intended to make a philosophical point, as an amusing engineering hack, or as an intellectual joke.
-The most well-known "useless machines" are those inspired by Marvin Minsky's design, in which the device's sole function is to switch itself off by operating its own off switch known as the leave me alone box. More elaborate devices and novelty toys, having some obvious function or entertainment value, have been based on these simple useless machines.
+A useless machine is a device which has a function but no direct purpose. It may be intended to make a philosophical point, as an amusing engineering hack, or as an intellectual joke.      
+The most well-known "useless machines" are those inspired by Marvin Minsky's design, in which the device's sole function is to switch itself off by operating its own off switch and is known as the leave me alone box.Another example of an useless machine is the Unplugger which once activated crawls across the floor until it yanks its own cord out of the wall. More elaborate devices and novelty toys, having some obvious function or entertainment value, have been based on these simple useless machines.
 
 
 
 
 ![Fig 1 Leave me alone box](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/UselessMachine.png/320px-UselessMachine.png)
 
-Fig 1 Leave me alone box
+Fig. 1 Leave me alone box
+
+![](http://s3.crackedcdn.com/phpimages/quickfix/2/0/1/160201_v1.jpg)
+
+
+Fig. 2 The Unplugger
+
+## EXISTING SOLUTIONS
+
+### 1. Bluetooth Controlled LED Table
+
+It is a 12 x 12 pixel screen in a coffee table that can be controlled via bluetooth and used as a cool room light/to play games on it. A software called Glediator is used to create animations for the LEDs. The LEDs can be controlled from a phone by installing the Arduino bluetooth controller app.
+Some of the options in the Bluetooth menu are:
+1. SD Card - Plays animations stored on the SD card
+2. Tetris
+3. Snake
+4. Pong
+5. Dice - Random nuber generator between 1 and 6
+6. High Scores - Displays high scores for tetris and snake
+
+
+![](https://i.pinimg.com/564x/28/d9/f0/28d9f0515f3342f76767b9114424441d.jpg)
+
+
+Fig. 3 Bluetooth Controlled LED Table
+
+### 2.Coke Piano/Launchpad
+
+![](http://i1.wp.com/crazymakerprojects.capnfatz.com/wp-content/uploads/2015/05/Arduino-Coke-Piano.jpg)
+
+Fig. 4 Coke Piano
+
+[Coke Piano video](https://youtu.be/Ttm62RBdOuo)
+
+
+
+
+The launchpad uses an arduino mega and a python script programmed with the PyAudio library. Basically, the launchpad can play any sound loop in .wav.
+The hardware (the protoboard with the arduino and components) is made of lots of transistors for 'body signal' amplification, so the coke can which is touched activates the transistor (BC548B NPN). The cokes are plugged in directly to the transistor's base with an wire. Then the arduino reads the data and sends it via serial to the python script.
+
+
 
