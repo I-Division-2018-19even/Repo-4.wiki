@@ -25,7 +25,7 @@ Fig. 2 The Unplugger
 
 ## EXISTING SOLUTIONS               
 
-### 1. Bluetooth Controlled LED Table     
+1. Bluetooth Controlled LED Table     
 
 It is a 12 x 12 pixel screen in a coffee table that can be controlled via bluetooth and used as a cool room light/to play games on it. A software called Glediator is used to create animations for the LEDs. The LEDs can be controlled from a phone by installing the Arduino bluetooth controller app.               
 Some of the options in the Bluetooth menu are:             
@@ -42,7 +42,7 @@ Some of the options in the Bluetooth menu are:
 
 Fig. 3 Bluetooth Controlled LED Table      
 
-### 2.Coke Piano/Launchpad       
+2.Coke Piano/Launchpad       
 
 ![](http://i1.wp.com/crazymakerprojects.capnfatz.com/wp-content/uploads/2015/05/Arduino-Coke-Piano.jpg)      
 
@@ -56,7 +56,7 @@ Fig. 4 Coke Piano
 The launchpad uses an arduino mega and a python script programmed with the PyAudio library. Basically, the launchpad can play any sound loop in .wav.      
 The hardware (the protoboard with the arduino and components) is made of lots of transistors for 'body signal' amplification, so the coke can which is touched activates the transistor (BC548B NPN). The cokes are plugged in directly to the transistor's base with an wire. Then the arduino reads the data and sends it via serial to the python script.
  
-### 3.Ball on plate PID controller     
+3.Ball on plate PID controller     
 
 ![](https://i.ytimg.com/vi/K-F_T59ZDPw/hqdefault.jpg)      
 
