@@ -1,1 +1,1 @@
-Welcome to the Repo-4 wiki!
+#gathering pertinent information
