@@ -59,7 +59,14 @@ The hardware (the protoboard with the arduino and components) is made of lots of
  
 
 3.Ball on plate PID controller
+
  [ball on plate PID controller](https://create.arduino.cc/projecthub/davidhamor/ball-and-plate-c48027)
+ 
+  System consist of 2 digital servo motors (Hitec HS-7955TG Ultra Torque), microcontroller Arduino MEGA 2560, and 4 wire 
+  resistive touchscreen (7"). There is Linear-Quadratic (LQ) regulator with Kalman filter working as Linear-quadratic 
+ estimator (LQE). This system can move any ( heavier ) round element to any point of the surface to an accuracy of ± 1 mm
+
+
 
  
 
