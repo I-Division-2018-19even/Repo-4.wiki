@@ -75,7 +75,7 @@ Fig. 5 Ball on plate PID controller
 
 
       
-     Fig 6.Aurdino water fountain
+     Fig. 6 Aurdino LED water fountain
 
     The musical water fountain uses the Arduino to control five water solenoids and five LED lights which dance to music.
     The sound detector reads the sound level of surrounding level and gives a numerical value to it,if the value is above
