@@ -69,7 +69,7 @@ Fig. 5 Ball on plate PID controller
  resistive touchscreen (7"). There is Linear-Quadratic (LQ) regulator with Kalman filter working as Linear-quadratic 
  estimator (LQE). 
 
-### 4.Arduino LED musical water fountain
+4. Arduino LED musical water fountain
  
     The musical water fountain uses the Arduino to control five water solenoids and five LED lights which dance to music.
     The sound detector reads the sound level of surrounding level and gives a numerical value to it,if the value is above
@@ -82,9 +82,9 @@ Fig. 5 Ball on plate PID controller
 
 Fig .6 Arduino LED Water fountain 
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJJO-7Qy-UbOvmfjVbrHtYvctA1YysubcgOhTd9nhs4aJPMIE14g)
 
-
-
+Fig .7 Arduino water fountain
 
 
 
