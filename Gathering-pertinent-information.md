@@ -56,6 +56,10 @@ Fig. 4 Coke Piano
 
 The launchpad uses an arduino mega and a python script programmed with the PyAudio library. Basically, the launchpad can play any sound loop in .wav.
 The hardware (the protoboard with the arduino and components) is made of lots of transistors for 'body signal' amplification, so the coke can which is touched activates the transistor (BC548B NPN). The cokes are plugged in directly to the transistor's base with an wire. Then the arduino reads the data and sends it via serial to the python script.
+ 
+
+3.Ball on plate PID controller
+ [ball on plate PID controller](https://create.arduino.cc/projecthub/davidhamor/ball-and-plate-c48027)
 
 
 
