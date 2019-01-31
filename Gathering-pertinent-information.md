@@ -88,6 +88,43 @@ Fig. 5 Ball on plate PID controller
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJJO-7Qy-UbOvmfjVbrHtYvctA1YysubcgOhTd9nhs4aJPMIE14g)
 
 Fig .7 Arduino water fountain
+## DIY PROJECTS RELATED TO USELESS MACHINE
+* https://youtu.be/zdVB95kj5T8
+* https://youtu.be/uUtAQnKdkY0
+* https://youtu.be/Ttm62RBdOuo
+* https://youtu.be/UVISquEcuzg
+* https://youtu.be/Lbkw0LFVZDI
+* https://youtu.be/L3l-zJafOnc
+* https://youtu.be/qw8SQgetNPo
+* https://youtu.be/EP2bWPwTVN4
+* https://youtu.be/FeiwwyLWPMo
+* https://youtu.be/YHNb84pfZGw
+## COMPONENTS OF PROJECT
+USELESS BOX MACHINE : Motor,Circuit board,Snap switch,DPDT Toggle switch,Two color LED,Battery Holder,100 ohm and 220 ohm resistors,Laser cut acrylic motor mount,base with mounting screw holes and arm, Screws, washers and nut,Set of four acrylic mounting washers
+
+USELESS BOX MACHINE CONTROLLED BY AURDUINO : Arduino Uno cardboard,3 servo motors,5 blue LEDs,2 green LEDs,1 red LEDs,3 switches,1 push button
+
+COKE PIANO : Cola cans,Arduino Leonardo,Mpr121
+
+DRUMSET WITH COKE : Multi-control board, USB cable, Cola cans, Alligator chip cable, Iron and copper wires, Wire stripper
+
+LED COFFE TABLE : Arduino Mega Board,Bluetooth Module,Addressable LED Strip Light WS2812B,Infrared proximity sensors,
+Wood glue,Wood filler,Oil based paint,Rosewood stain 
+
+AURDUINO RGB LED CONTROL : Arduino,RGB LED,Bluetooth Module, Jumpers ,Breadboard, Smartphone
+
+MINI FOUNTAIN : 4x12V mini fountain,4 relay module, Arduino,12V power supply for the mini fountains,Female/Male to male jumper cables
+
+HANDHELD GAMING : 1x Arduino Pro Micro,1x OLED Display,6x Tactile Push Button,1x Piezo Speaker,1x Common Anode RGB LED
+
+
+
+
+
+
+
+
+
 
 
 
