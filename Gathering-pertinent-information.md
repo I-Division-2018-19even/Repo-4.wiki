@@ -77,10 +77,10 @@ Fig. 5 Ball on plate PID controller
     corresponding LED light which is assigned to the solenoid lights up-when the valve again is below the threshold it 
     then closes. 
 
+    ![water fountain](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSREjTQOPS_BtUNV3iv1McNMxkcZJl812MymijjcrRCVDR8Uh2roA)
 
 
-
-
+Fig .6 Arduino LED Water fountain 
 
 
 
