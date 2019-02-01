@@ -92,7 +92,7 @@ corresponding LED light which is assigned to the solenoid lights up-when the val
 Fig .7 Arduino water fountain
 
 
-#5 .Dare to write machine/box
+# 5. Dare to write machine/box
 
 
 ## DIY PROJECTS RELATED TO USELESS MACHINE
