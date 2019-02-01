@@ -23,9 +23,12 @@ Fig. 1 Leave me alone box
 
 Fig. 2 The Unplugger                  
 
+
+
 ## EXISTING SOLUTIONS               
 
-# 1. Bluetooth Controlled LED Table     
+
+### 1. Bluetooth Controlled LED Table     
 
 It is a 12 x 12 pixel screen in a coffee table that can be controlled via bluetooth and used as a cool room light/to play games on it. A software called Glediator is used to create animations for the LEDs. The LEDs can be controlled from a phone by installing the Arduino bluetooth controller app.               
 Some of the options in the Bluetooth menu are:             
@@ -42,7 +45,8 @@ Some of the options in the Bluetooth menu are:
 
 Fig. 3 Bluetooth Controlled LED Table      
 
-# 2.Coke Piano/Launchpad       
+
+### 2.Coke Piano/Launchpad       
 
 ![](http://i1.wp.com/crazymakerprojects.capnfatz.com/wp-content/uploads/2015/05/Arduino-Coke-Piano.jpg)      
 
@@ -56,7 +60,8 @@ Fig. 4 Coke Piano
 The launchpad uses an arduino mega and a python script programmed with the PyAudio library. Basically, the launchpad can play any sound loop in .wav.      
 The hardware (the protoboard with the arduino and components) is made of lots of transistors for 'body signal' amplification, so the coke can which is touched activates the transistor (BC548B NPN). The cokes are plugged in directly to the transistor's base with an wire. Then the arduino reads the data and sends it via serial to the python script.
  
-# 3.Ball on plate PID controller     
+
+### 3.Ball on plate PID controller     
 
 ![](https://i.ytimg.com/vi/K-F_T59ZDPw/hqdefault.jpg)      
 
@@ -69,7 +74,7 @@ Fig. 5 Ball on plate PID controller
  resistive touchscreen (7"). There is Linear-Quadratic (LQ) regulator with Kalman filter working as Linear-quadratic 
  estimator (LQE). 
 
-# 4. Arduino LED musical water fountain
+### 4. Arduino LED musical water fountain
 
  
     
@@ -89,10 +94,22 @@ corresponding LED light which is assigned to the solenoid lights up-when the val
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJJO-7Qy-UbOvmfjVbrHtYvctA1YysubcgOhTd9nhs4aJPMIE14g)
 
 
-Fig .7 Arduino water fountain
+Fig. 7 Arduino water fountain
 
 
-# 5. Dare to write machine/box
+###5. RGB LED Cube
+
+
+
+
+
+
+Fig. 8 4x4x4 RGB LED Cube
+
+Basically an LED cube is a 3 dimensional cube made up of Light Emitting Diodes (LEDs).
+The cube has 64 LEDs which make up it's 4 layers(positives) and 16 columns(negatives). These are all wired to a Arduino Uno. An Arduino is a single-board microcontroller, intended to make the application of interactive objects or environments more accessible. The code is programmed in such a way that the Arduino Uno can control the individual LEDs to display various patterns.
+
+[RGB LED Cube Demo](https://youtu.be/ly7p-gdOOjg)
 
 
 ## DIY PROJECTS RELATED TO USELESS MACHINE
@@ -231,5 +248,5 @@ References
 4.	https://www.instructables.com/id/Arduino-LED-Coffee-Table/?utm_source=newsletter&utm_medium=email
 5.	https://www.youtube.com/watch?v=Ttm62RBdOuo&feature=youtu.be
 6.	https://create.arduino.cc/projecthub/davidhamor/ball-and-plate-c48027
-
+7.      https://www.instructables.com/id/4x4x4-LED-Cube-Arduino-Uno/
 
