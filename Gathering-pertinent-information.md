@@ -25,7 +25,7 @@ Fig. 2 The Unplugger
 
 ## EXISTING SOLUTIONS               
 
-1. Bluetooth Controlled LED Table     
+# 1. Bluetooth Controlled LED Table     
 
 It is a 12 x 12 pixel screen in a coffee table that can be controlled via bluetooth and used as a cool room light/to play games on it. A software called Glediator is used to create animations for the LEDs. The LEDs can be controlled from a phone by installing the Arduino bluetooth controller app.               
 Some of the options in the Bluetooth menu are:             
@@ -42,7 +42,7 @@ Some of the options in the Bluetooth menu are:
 
 Fig. 3 Bluetooth Controlled LED Table      
 
-2.Coke Piano/Launchpad       
+# 2.Coke Piano/Launchpad       
 
 ![](http://i1.wp.com/crazymakerprojects.capnfatz.com/wp-content/uploads/2015/05/Arduino-Coke-Piano.jpg)      
 
@@ -56,7 +56,7 @@ Fig. 4 Coke Piano
 The launchpad uses an arduino mega and a python script programmed with the PyAudio library. Basically, the launchpad can play any sound loop in .wav.      
 The hardware (the protoboard with the arduino and components) is made of lots of transistors for 'body signal' amplification, so the coke can which is touched activates the transistor (BC548B NPN). The cokes are plugged in directly to the transistor's base with an wire. Then the arduino reads the data and sends it via serial to the python script.
  
-3.Ball on plate PID controller     
+# 3.Ball on plate PID controller     
 
 ![](https://i.ytimg.com/vi/K-F_T59ZDPw/hqdefault.jpg)      
 
@@ -69,25 +69,28 @@ Fig. 5 Ball on plate PID controller
  resistive touchscreen (7"). There is Linear-Quadratic (LQ) regulator with Kalman filter working as Linear-quadratic 
  estimator (LQE). 
 
-4. Arduino LED musical water fountain
- 
-    ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSREjTQOPS_BtUNV3iv1McNMxkcZJl812MymijjcrRCVDR8Uh2roA)
+# 4. Arduino LED musical water fountain
 
+ 
+    
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSREjTQOPS_BtUNV3iv1McNMxkcZJl812MymijjcrRCVDR8Uh2roA)
 
       
-     Fig. 6 Aurdino LED water fountain
+   Fig. 6 Arduino LED water fountain
 
-    The musical water fountain uses the Arduino to control five water solenoids and five LED lights which dance to music.
-    The sound detector reads the sound level of surrounding level and gives a numerical value to it,if the value is above
-    a certain value(threshold value),a signal is sent to open the water solenoid allowing water to jet out-The 
-    corresponding LED light which is assigned to the solenoid lights up-when the valve again is below the threshold it 
-    then closes. 
+
+The musical water fountain uses Arduino to control five water solenoids and five LED lights which dance to music.
+The sound detector reads the sound level of surrounding level and gives a numerical value to it,if the value is above
+a certain value(threshold value),a signal is sent to open the water solenoid allowing water to jet out-The 
+corresponding LED light which is assigned to the solenoid lights up-when the valve again is below the threshold it then closes. 
 
   
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJJO-7Qy-UbOvmfjVbrHtYvctA1YysubcgOhTd9nhs4aJPMIE14g)
 
+
 Fig .7 Arduino water fountain
+
 ## DIY PROJECTS RELATED TO USELESS MACHINE
 * https://youtu.be/zdVB95kj5T8
 * https://youtu.be/uUtAQnKdkY0
@@ -100,34 +103,22 @@ Fig .7 Arduino water fountain
 * https://youtu.be/FeiwwyLWPMo
 * https://youtu.be/YHNb84pfZGw
 ## COMPONENTS OF PROJECT
-USELESS BOX MACHINE : Motor,Circuit board,Snap switch,DPDT Toggle switch,Two color LED,Battery Holder,100 ohm and 220 ohm resistors,Laser cut acrylic motor mount,base with mounting screw holes and arm, Screws, washers and nut,Set of four acrylic mounting washers
+USELESS BOX MACHINE : Motor,Circuit board,Snap switch,DPDT Toggle switch,Two color LED,Battery Holder,100 ohm and 220 ohm resistors,Laser cut acrylic motor mount,base with mounting screw holes and arm, Screws, washers and nut,Set of four acrylic mounting washers.
 
-USELESS BOX MACHINE CONTROLLED BY AURDUINO : Arduino Uno cardboard,3 servo motors,5 blue LEDs,2 green LEDs,1 red LEDs,3 switches,1 push button
+USELESS BOX MACHINE CONTROLLED BY ARDUINO : Arduino Uno cardboard,3 servo motors,5 blue LEDs,2 green LEDs,1 red LEDs,3 switches,1 push button
 
 COKE PIANO : Cola cans,Arduino Leonardo,Mpr121
 
 DRUMSET WITH COKE : Multi-control board, USB cable, Cola cans, Alligator chip cable, Iron and copper wires, Wire stripper
 
-LED COFFE TABLE : Arduino Mega Board,Bluetooth Module,Addressable LED Strip Light WS2812B,Infrared proximity sensors,
+LED COFFEE TABLE : Arduino Mega Board,Bluetooth Module,Addressable LED Strip Light WS2812B,Infrared proximity sensors,
 Wood glue,Wood filler,Oil based paint,Rosewood stain 
 
-AURDUINO RGB LED CONTROL : Arduino,RGB LED,Bluetooth Module, Jumpers ,Breadboard, Smartphone
+ARDUINO RGB LED CONTROL : Arduino,RGB LED,Bluetooth Module, Jumpers ,Breadboard, Smartphone
 
 MINI FOUNTAIN : 4x12V mini fountain,4 relay module, Arduino,12V power supply for the mini fountains,Female/Male to male jumper cables
 
 HANDHELD GAMING : 1x Arduino Pro Micro,1x OLED Display,6x Tactile Push Button,1x Piezo Speaker,1x Common Anode RGB LED
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
