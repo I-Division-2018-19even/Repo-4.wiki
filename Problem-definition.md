@@ -71,10 +71,10 @@ Rugged|0|0|0|-|0
 
 
 ## List of functions
-1.The useless machine should be used by only one user at a time.
-2.There must be a continuous interaction between the machine and user.
-3.The machine must be working on the power supplied by a battery.
-4.The machine should contain additional features like music or LED lighting system.
+1. The useless machine should be used by only one user at a time.
+2. There must be a continuous interaction between the machine and user.
+3. The machine must be working on the power supplied by a battery.
+4. The machine should contain additional features like music or LED lighting system.
 
 
 ### Problem definition version 1.3
