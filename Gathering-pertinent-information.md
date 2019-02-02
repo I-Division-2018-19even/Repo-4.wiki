@@ -32,7 +32,7 @@ A Fidget spinner is a toy that consists of a ball bearing in the centre of the m
 
 ![fidget](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDvtHtHD7IgXMgUUzozSo36IRbViNmuA235s2W_6FbpXoLZW_h) ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZXwHtgvHLK66jtqjFNodMR7RhXW2oWC9uLQX7M3nhQdvNCWL7)           
 
-                                                    Fig. 1 Fidget spinner
+                                                Fig. 1 Fidget spinner
 
 ## EXISTING SOLUTIONS               
 
