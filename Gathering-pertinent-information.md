@@ -21,9 +21,18 @@ Fig. 1 Leave me alone box
 ![](http://s3.crackedcdn.com/phpimages/quickfix/2/0/1/160201_v1.jpg)                
 
 
-Fig. 2 The Unplugger                  
+Fig. 2 The Unplugger
 
 
+## DIRECT SOLUTIONS
+
+### 1. Fidget spinner
+
+A Fidget spinner is a toy that consists of a ball bearing in the centre of the multi-lobed(typically two or three)flat structures made from metal or plastic designed to spin along its axis with little effort. Fidget spinner has been promoted as helping people who have trouble focusing or those who fidget to relieve nervous energy,anxiety,or psychological stress.
+
+![fidget](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDvtHtHD7IgXMgUUzozSo36IRbViNmuA235s2W_6FbpXoLZW_h)    ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZXwHtgvHLK66jtqjFNodMR7RhXW2oWC9uLQX7M3nhQdvNCWL7)           
+
+                                                              Fig. 1 Fidget spinner
 
 ## EXISTING SOLUTIONS               
 
