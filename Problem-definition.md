@@ -54,7 +54,7 @@ Rugged|0|0|0|-|0
 
 ### Problem definiton version 1.1
 
-
+"Design an innovative Useless Machine as an entertainment source which is user friendly,safe,mobile and rugged."
 
 
 
@@ -63,9 +63,10 @@ Rugged|0|0|0|-|0
 2. It should have atleast 3 hours battery backup.
 3. The weight of the useless machine should not exceed 3 kg.
 4. The size of useless machine should be atleast 4 feet in length.
-
+ 
 ### Problem definition version 1.2
 
+"Design an innovative useless machine as an entertainment source which is user friendly,safe,mobile and rugged. It should not exceed a weight of 3 kg with a size of atleast 4 feet in length and a battery backup of atleast 3 hours. Also the machine should not exceed 4000 rupees in cost."
 
 
 
