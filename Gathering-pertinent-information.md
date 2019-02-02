@@ -98,7 +98,7 @@ The cube has 64 LEDs which make up it's 4 layers(positives) and 16 columns(negat
 [RGB LED Cube Demo](https://youtu.be/ly7p-gdOOjg)
 
 
-### 4. Arduino LED musical water fountain
+### 5. Arduino LED musical water fountain
 
  
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSREjTQOPS_BtUNV3iv1McNMxkcZJl812MymijjcrRCVDR8Uh2roA)
