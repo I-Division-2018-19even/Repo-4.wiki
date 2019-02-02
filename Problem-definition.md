@@ -24,7 +24,7 @@ SI NO.|Observations from Lit.Survey|Requirements
 ## Pairwise Comparison Chart
 
 Objectives|Entertainment|Mobile|User-friendly|Rugged|Score
--|-|-|-|-
+-|-|-|-|-|-
 Entertainment|-|1|1|1|3
 Mobile|0|-|0|1|1
 User friendly|0|1|-|1|2
@@ -38,9 +38,9 @@ Rugged|0|0|0|-|0
 SI NO.|Objectives
 -|-
 01|Entertaining
-02|Safe
-03|Rugged
-04|Mobile
+02|User-friendly
+03|Mobile
+04|Rugged
 
 
 ### Problem definiton version 1.1
