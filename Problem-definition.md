@@ -48,13 +48,10 @@ Rugged|0|0|0|-|0
 
 ## List of objectives
 
-SI NO.|Objectives
--|-
-01|Entertaining
-02|User-friendly
-03|Mobile
-04|Rugged
-
+a. The useless machine made must be entertaining.
+b. The useless machine must be user friendly and harmless(No sharp edges or function that can hurt people).
+c. The useless machine must be mobile(It can be moved or displaced from one place to other).
+d. The useless machine must be Rugged(It must be made with such components so that it has long life).
 
 ### Problem definiton version 1.1
 
