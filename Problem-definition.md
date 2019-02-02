@@ -50,6 +50,7 @@ SI NO.|Question|Answer|Category
 
 9|Should the interaction between user and machine will be continuous|Yes |Function   
 
+-|-|-|-
 
 ## Requirement table
 
