@@ -29,8 +29,8 @@ SI NO.|Question|Answer|Category
 
 SI NO.|Observations from Lit.Survey|Requirements
 -|-|-
-1|Based on the weight of the useless machine|Should not exceed 4kg
-2|Based on the size of the useless machine|It should not exceed atleast 4 feet in length
+1|Based on the weight of the useless machine|Should not exceed 3kg
+2|Based on the size of the useless machine|It should be atleast 4 feet in length
 3|Based on the basic function of the machine|It should be user friendly
 4|Based on the materials used in useless machine|It should be rugged
 
@@ -61,7 +61,8 @@ Rugged|0|0|0|-|0
 ## List of constraints
 1. Cost of the machine cannot exceed 4000 rupees.
 2. It should have atleast 3 hours battery backup.
-
+3. The weight of the useless machine should not exceed 3 kg.
+4. The size of useless machine should be atleast 4 feet in length.
 
 ### Problem definition version 1.2
 
