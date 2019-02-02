@@ -246,5 +246,5 @@ References
 4.	https://www.instructables.com/id/Arduino-LED-Coffee-Table/?utm_source=newsletter&utm_medium=email
 5.	https://www.youtube.com/watch?v=Ttm62RBdOuo&feature=youtu.be
 6.	https://create.arduino.cc/projecthub/davidhamor/ball-and-plate-c48027
-7.      https://www.instructables.com/id/4x4x4-LED-Cube-Arduino-Uno/
+7. https://www.instructables.com/id/4x4x4-LED-Cube-Arduino-Uno/
 
