@@ -2,7 +2,7 @@
 
 1.Need statement: **Useless Machine**
 
-2.Designers: Ayush utsav,Isha Bhandary,Madhushree Joshi,Ganesh V Akkimardi,Anup Sharanappa Hadalageri
+2.Designers: Ayush utsav(919),Isha Bhandary(923),Madhushree Joshi(972),Ganesh V Akkimardi(968),Anup Sharanappa Hadalageri(901)
 
 3.Client: Prof. Manikanta Pujar
 
