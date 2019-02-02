@@ -22,7 +22,7 @@ SI NO.|Question|Answer|Category
 7|How long must be the working duration of the machine|Atleast 3 hours|Constraints
 8|How many user is expected to use the machine at a time|Only one|Function
 9|Should the interaction between user and machine will be continuous|Yes |Function   
-
+10|The power supplied to the machine will be through electricity or by a battery|Battery|Function
 
 
 ## Requirement table
