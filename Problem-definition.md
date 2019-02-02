@@ -29,7 +29,10 @@ SI NO.|Question|Answer|Category
 
 SI NO.|Observations from Lit.Survey|Requirements
 -|-|-
-
+1|Based on the weight of the useless machine|Should not exceed 4kg
+2|Based on the size of the useless machine|It should not exceed atleast 4 feet in length
+3|Based on the basic function of the machine|It should be user friendly
+4|Based on the materials used in useless machine|It should be rugged
 
 ## Pairwise Comparison Chart
 
