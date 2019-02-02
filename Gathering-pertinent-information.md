@@ -34,6 +34,20 @@ A Fidget spinner is a toy that consists of a ball bearing in the centre of the m
 
                                                 Fig. 1 Fidget spinner
 
+### 2. RGB LED Cube
+
+
+
+![](http://img.gunook.com/upload/8/e0/8e0170bf847368f674ad309702bba3c2_thumb.jpg)
+
+
+Fig. 2 4x4x4 RGB LED Cube
+
+Basically an LED cube is a 3 dimensional cube made up of Light Emitting Diodes (LEDs).
+The cube has 64 LEDs which make up it's 4 layers(positives) and 16 columns(negatives). These are all wired to a Arduino Uno. An Arduino is a single-board microcontroller, intended to make the application of interactive objects or environments more accessible. The code is programmed in such a way that the Arduino Uno can control the individual LEDs to display various patterns.
+
+[RGB LED Cube Demo](https://youtu.be/ly7p-gdOOjg)
+
 ## EXISTING SOLUTIONS               
 
 
@@ -83,28 +97,14 @@ Fig. 5 Ball on plate PID controller
  resistive touchscreen (7"). There is Linear-Quadratic (LQ) regulator with Kalman filter working as Linear-quadratic 
  estimator (LQE). 
 
-### 4. RGB LED Cube
 
-
-
-![](http://img.gunook.com/upload/8/e0/8e0170bf847368f674ad309702bba3c2_thumb.jpg)
-
-
-Fig. 6 4x4x4 RGB LED Cube
-
-Basically an LED cube is a 3 dimensional cube made up of Light Emitting Diodes (LEDs).
-The cube has 64 LEDs which make up it's 4 layers(positives) and 16 columns(negatives). These are all wired to a Arduino Uno. An Arduino is a single-board microcontroller, intended to make the application of interactive objects or environments more accessible. The code is programmed in such a way that the Arduino Uno can control the individual LEDs to display various patterns.
-
-[RGB LED Cube Demo](https://youtu.be/ly7p-gdOOjg)
-
-
-### 5. Arduino LED musical water fountain
+### 4. Arduino LED musical water fountain
 
  
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSREjTQOPS_BtUNV3iv1McNMxkcZJl812MymijjcrRCVDR8Uh2roA)
 
 
- Fig. 7 Arduino LED water fountain
+ Fig. 6 Arduino LED water fountain
 
 
 The musical water fountain uses Arduino to control five water solenoids and five LED lights which dance to music.
@@ -116,7 +116,7 @@ corresponding LED light which is assigned to the solenoid lights up-when the val
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJJO-7Qy-UbOvmfjVbrHtYvctA1YysubcgOhTd9nhs4aJPMIE14g)
 
-Fig. 8 Arduino water fountain
+Fig. 7 Arduino water fountain
 
 
 ## DIY PROJECTS RELATED TO USELESS MACHINE
