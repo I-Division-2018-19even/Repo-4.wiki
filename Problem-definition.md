@@ -13,23 +13,14 @@
 SI NO.|Question|Answer|Category
 -|-|-|-
 1|What is the purpose of the machine|To entertain and relieve stress|objective
--|-|-|-
 2|Should the machine will be mobile or stationary|Mobile|Objective
--|-|-|-
 3|Should it have any movable component|Yes|Objective
--|-|-|-
 4|What age group is of targeted user|Above 22 years|Objective
--|-|-|-
 5|Will it would be fully automatic or required user interaction|Yes user interaction is required|Objective
--|-|-|-
 6|What shape of materials can the machine be made of|It should be made of harmless components|objective
--|-|-|-
 6|How much can the machine cost|It can cost upto 4000 rupees|Constraints
--|-|-|-
 7|How long must be the working duration of the machine|Atleast 3 hours|Constraints
--|-|-|-
 8|How many user is expected to use the machine at a time|Only one|Function
--|-|-|-
 9|Should the interaction between user and machine will be continuous|Yes |Function   
 
 
