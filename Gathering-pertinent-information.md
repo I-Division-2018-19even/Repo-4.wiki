@@ -48,7 +48,7 @@ Fig. 2 Fidget cube
 
 Fig. 3 Tradational massage chair
 
-A massage chair is a chair designed for massages. Traditional massage chairs allow easy access to the head, shoulders, and back of a massage recipient, while robotic massage chairs use electronic vibrators and motors to provide a massage 
+A massage chair is a chair designed for massages. Traditional massage chairs allow easy access to the head, shoulders, and back of a massage recipient, while robotic massage chairs use electronic vibrators and motors to provide a massage. 
 
 ## EXISTING SOLUTIONS               
 
