@@ -56,9 +56,14 @@ Fig. 2 The Unplugger
 
 A Fidget spinner is a toy that consists of a ball bearing in the centre of the multi-lobed(typically two or three)flat structures made from metal or plastic designed to spin along its axis with little effort. Fidget spinner has been promoted as helping people who have trouble focusing or those who fidget to relieve nervous energy,anxiety,or psychological stress.
 
-![fidget](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDvtHtHD7IgXMgUUzozSo36IRbViNmuA235s2W_6FbpXoLZW_h) ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZXwHtgvHLK66jtqjFNodMR7RhXW2oWC9uLQX7M3nhQdvNCWL7)           
+![fidget](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDvtHtHD7IgXMgUUzozSo36IRbViNmuA235s2W_6FbpXoLZW_h) 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZXwHtgvHLK66jtqjFNodMR7RhXW2oWC9uLQX7M3nhQdvNCWL7)           
 
                                                 Fig. 1 Fidget spinner
+
+https://pt.dhgate.com/product/creative-hand-spinner-iron-man-fidget-spinners/400340787.html
+
+https://pt.dhgate.com/product/creative-hand-spinner-iron-man-fidget-spinners/400340787.html
 
 ### 2. Fidget cube
 
@@ -68,11 +73,15 @@ The Fidget Cube is a small hand held-device(Known as fidget toy or stimulator to
 
 Fig. 2 Fidget cube 
 
+https://www.amazon.in/Toyzstation-Anti-Stress-Anti-anxiety-Children-Reliever/dp/B075HXD8L2
+
 ### 3. Massage Chair machine
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMA_0eUeZBKgnHBjp49fFXkeDFx6QgxibAuIfbPuoD5Xf1EIOXjQ)
 
 Fig. 3 Traditional massage chair
+
+http://chinaflame.sell.everychina.com/p-90668605-intelligence-luxury-massage-chair-office-massage-chair-leisure-massage-chair.html
 
 A massage chair is a chair designed for massages. Traditional massage chairs allow easy access to the head, shoulders, and back of a massage recipient, while robotic massage chairs use electronic vibrators and motors to provide a massage. 
 Nowadays there are Smart massage chairs which offer Intersound Technology to soothe and satiate your senses as you customize your massage by playing your favorite music using bluetooth.
