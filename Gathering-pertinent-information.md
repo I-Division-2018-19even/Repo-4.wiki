@@ -98,6 +98,7 @@ Some of the options in the Bluetooth menu are:
 
 Fig. 3 Bluetooth Controlled LED Table      
 
+https://www.instructables.com/id/Arduino-LED-coffee-Table/
 
 ### 2.Coke Piano/Launchpad       
 
@@ -120,6 +121,8 @@ The hardware (the protoboard with the arduino and components) is made of lots of
 
     Fig. 5 LED cube
 
+https://www.banggood.in/8x8x8-LED-Cube-3D-Light-Square-Blue-LED-Electronic-DIY-Kit-p-1055438.html?cur_warehouse=CN
+
 An Arduino LED Cube is a fantastic project; it can be used as a decoration piece or used with other equipment like microphones or motion sensors for various applications. Basically an LED cube is a 3 dimensional cube made out of Light Emitting Diodes (LEDs). The Cube can be made in various ways but for this project, a simple setup is used that is controlled by an Arduino Uno microcontroller.
 
 ### 4. Arduino LED musical water fountain
@@ -130,6 +133,7 @@ An Arduino LED Cube is a fantastic project; it can be used as a decoration piece
 
  Fig. 6 Arduino LED water fountain
 
+https://www.youtube.com/watch?v=exPk8KZzVXw
 
 The musical water fountain uses Arduino to control five water solenoids and five LED lights which dance to music.
 The sound detector reads the sound level of surrounding level and gives a numerical value to it,if the value is above
@@ -142,6 +146,7 @@ corresponding LED light which is assigned to the solenoid lights up-when the val
 
 Fig. 7 Arduino water fountain
 
+https://www.youtube.com/watch?v=EP2bWPwTVN4
 
 ## DIY PROJECTS RELATED TO USELESS MACHINE
 * https://youtu.be/zdVB95kj5T8
