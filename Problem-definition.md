@@ -1,82 +1,82 @@
 # Case Study
 
-1.Need statement: **Useless Machine**
+1.Need statement: **"Useless Machine"**
 
-2.Designers: Ayush utsav(919),Isha Bhandary(923),Madhushree Joshi(972),Ganesh V Akkimardi(968),Anup Sharanappa Hadalageri(901)
+2.Designers: **Ayush utsav(919),Isha Bhandary(923),Madhushree Joshi(972),Ganesh V Akkimardi(968),Anup Sharanappa Hadalageri(901)**
 
-3.Client: Prof. Manikanta Pujar
+3.Client: **Prof. Manikanta Pujar**
 
-4.Users: Office Employees
+4.Users:**Office Employees**
 
 ## Question and answers table
 
 SI NO.|Question|Answer|Category
 -|-|-|-
-1|What is the purpose of the machine|To entertain and relieve stress|objective
-2|Should the machine will be mobile or stationary|Mobile|Objective
-3|Should it have any movable component|Yes|Objective
-4|What age group is of targeted user|Above 22 years|Objective
-5|Will it would be fully automatic or required user interaction|Yes user interaction is required|Objective
-6|What shape of materials can the machine be made of|It should be made of harmless components|objective
-6|How much can the machine cost|It can cost upto 4000 rupees|Constraints
-7|How long must be the working duration of the machine|Atleast 3 hours|Constraints
-8|How many user is expected to use the machine at a time|Only one|Function
-9|Should the interaction between user and machine will be continuous|Yes |Function   
-10|The power supplied to the machine will be through electricity or by a battery|Battery|Function
+1|What is the purpose of the machine?|To entertain and to relieve stress|Objective
+2|Should the machine be mobile or stationary?|Mobile|Objective
+3|Should it have any movable components?|Yes|Objective
+4|What age group do the targeted users belong to?|Above 22 years|Objective
+5|Will it would be fully automatic or require user interaction?|User interaction is required|Objective
+6|What shape of materials can the machine be made out of?|It should be made out of harmless components|Objective
+6|How much can the machine cost?|It can cost up to 4000 rupees|Constraint
+7|How long must be the working duration of the machine?|At least 3 hours|Constraint
+8|How many users are expected to use the machine at a time?|Only one user|Function
+9|Should the interaction between the user and the machine be continuous?|Yes |Function   
+10|The power supplied to the machine will be through electricity or by a battery?|Battery|Function
 
 
 ## Requirement table
 
-SI NO.|Observations from Lit.Survey|Requirements
+SI NO.|Observations from Lit. Survey|Requirements
 -|-|-
-1|Based on the weight of the useless machine|Should not exceed 3kg
-2|Based on the size of the useless machine|It should be atleast 4 feet in length
+1|Based on the weight of the useless machine|Should not exceed 3 kg
+2|Based on the size of the useless machine|It should be upto 4 feet in length
 3|Based on the basic function of the machine|It should be user friendly
 4|Based on the materials used in useless machine|It should be rugged
 
 ## Pairwise Comparison Chart
 
-Objectives|Entertainment|Mobile|User-friendly|Rugged|Score
+Objectives|Entertainment|Mobility|Safety|Rugged|Score
 -|-|-|-|-|-
 Entertainment|****|1|1|1|3
-User friendly/Safe|0|1|****|1|2
 Mobility|0|****|0|1|1
+Safety|0|1|****|1|2
 Rugged|0|0|0|****|0
-
-
 
 
 ## List of objectives
 1. The useless machine made must be entertaining.
-2. The useless machine must be user friendly and harmless(No sharp edges or function that can hurt people).
+2. The useless machine must be harmless(No sharp edges or functions that can hurt people).
 3. The useless machine must be mobile(It can be moved or displaced from one place to other).
-4. The useless machine must be Rugged(It must be made with such components so that it has long life).
+4. The useless machine must be rugged(It must be made with components such that it has a long life).
 
-### Problem definiton version 1.1
+### Problem definition version 1.1
 
-"Design an innovative useless machine as an entertainment source which is user friendly,safe,mobile and rugged."
+"Design an innovative useless machine as an entertainment source which is safe,mobile and rugged."
 
 
 
 ## List of constraints
+
 1. Cost of the machine cannot exceed 4000 rupees.
-2. It should have atleast 3 hours battery backup.
+2. It should have at least 3 hours battery backup.
 3. The weight of the useless machine should not exceed 3 kg.
-4. The size of useless machine should be atleast 4 feet in length.
+4. The size of the useless machine should be up to 4 feet in length.
  
 ### Problem definition version 1.2
 
-"Design an innovative useless machine as an entertainment source which is user friendly,safe,mobile and rugged. It should not exceed a weight of 3 kg with a size of atleast 4 feet and a battery backup of atleast 3 hours. Also the machine should not exceed 4000 rupees in cost."
+"Design an innovative useless machine as an entertainment source which is safe,mobile and rugged. It should not exceed a weight of 3 kg with a size of up to 4 feet in length and it should have a battery backup of at least 3 hours. Also the cost of the machine should not exceed 4000 rupees."
 
 
 
 ## List of functions
+
 1. The useless machine should be used by only one user at a time.
-2. There must be a continuous interaction between the machine and user.
-3. The machine must be working on the power supplied by a battery.
-4. The machine should contain additional features like music or LED lighting system.
+2. The machine should interact continuously with the user.
+3. The machine should work on the power supplied by a battery.
+4. The machine should contain additional features like playing music or an LED lighting system.
 
 
 ### Problem definition version 1.3
 
-"Design an innovative Useless machine as an entertainment source which is userfriendly,safe,mobile and rugged. It should not exceed a weight of 3 kg with a size of atleast 4 feet and a battery backup of atleast 3 hours. Also the mchine should not exceed 4000 rupees in cost. The machine should work on the power supplied to it by a battery and it can be used by only one user at a time with continuous interaction between user and machine. Also it must have some additional features like music or LED lighting system."
+"Design an innovative useless machine as an entertainment source which is safe,mobile and rugged. It should not exceed a weight of 3 kg with a size of up to 4 feet in length and a battery backup of at least 3 hours. Also the cost of the machine should not exceed 4000 rupees. The machine should work on the power supplied to it by a battery and it should be used by only one user at a time with continuous interaction between the user and the machine. Also it must have some additional features like playing music or an LED lighting system."
