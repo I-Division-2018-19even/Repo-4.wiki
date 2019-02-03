@@ -134,18 +134,14 @@ Fig. 7 Arduino water fountain
 
 ### Component Table
 
-Components or Parts used 	Mechanism/working  principle 
-identified	Links
-Ardino mega	The Arduino Uno board is a microcontroller based on the ATmega328	https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html
-DPDT Toggle switch	Working of DPDT Switch. DPDT is a double pole double throw switch. It routes two separate circuits, connecting each of two inputs to one of two outputs..	https://learn.sparkfun.com/tutorials/switch-basics/all
-		
-Servo motors	Working Principle of AC Servo Motor This error voltage is applied to the servo amplifier and then to the control phase of the motor. With the control voltage, the rotor of the motor rotates in required direction till the error becomes zero. 	https://en.wikipedia.org/wiki/Servomotor
-
-		
-		
-Bluetooth Module	Communication principle. The Bluetooth standard is based upon a master/slaveoperational mode. The term "piconet" is used to refer to the network formed by one device and all devices found within its range	https://www.itead.cc/wiki/Serial_Port_Bluetooth_Module_(Master/Slave)_:_HC-05
-Breadboard	Breadboards are designed to work with through-hole electronic components. These components have long metal leads that are designed to be inserted through holes in a printed circuit board (PCB) that are plated with a thin copper coating, which allows the components' leads to be soldered to the board.	https://en.wikipedia.org/wiki/Breadboard
- 1x Arduino Pro Micro	The Arduino Pro Mini is a microcontroller board based on the ATmega328. ... The Arduino Pro Miniis intended for semi-permanent installation in objects or exhibitions. ... T	https://store.arduino.cc/usa/arduino-pro-mini
+S NO|Components or Parts used|Mechanism/working  principle identified|Links
+-|-|-|-
+1|Arduino mega|The Arduino Uno board is a micro controller based on the ATmega328|	https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html
+2|DPDT Toggle switch|DPDT is a double pole double throw switch. It routes two separate circuits, connecting each of two inputs to one of two outputs|https://learn.sparkfun.com/tutorials/switch-basics/all
+3|Servo motors|An error voltage is applied to the servo amplifier and then to the control phase of the motor. With the control voltage, the rotor of the motor rotates in required direction till the error becomes zero.| 	https://en.wikipedia.org/wiki/Servomotor
+4|Bluetooth Module|The Bluetooth standard is based upon a master/slaveoperational mode. The term "piconet" is used to refer to the network formed by one device and all devices found within its range|	https://www.itead.cc/wiki/Serial_Port_Bluetooth_Module_(Master/Slave)_:_HC-05
+5|Breadboard|Breadboards are designed to work with through-hole electronic components. These components have long metal leads that are designed to be inserted through holes in a printed circuit board (PCB) that are plated with a thin copper coating, which allows the components' leads to be soldered to the board.|https://en.wikipedia.org/wiki/Breadboard
+6|1x Arduino Pro Micro|The Arduino Pro Mini is a microcontroller board based on the ATmega328. ... The Arduino Pro Miniis intended for semi-permanent installation in objects or exhibitions.|https://store.arduino.cc/usa/arduino-pro-mini
 1x OLED Display
 	An organic light-emitting diode (OLED) is a light-emitting diode (LED) in which the emissive ... AnOLED display can be driven with a passive-matrix (PMOLED) or ... 1 History. 1.1 The first practical OLEDs. 2 Working principle; 3 Carrie	https://randomnerdtutorials.com/guide-for-oled-display-with-arduino/
 		
