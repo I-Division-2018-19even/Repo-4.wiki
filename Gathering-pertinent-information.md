@@ -63,8 +63,7 @@ A Fidget spinner is a toy that consists of a ball bearing in the centre of the m
 
 https://pt.dhgate.com/product/creative-hand-spinner-iron-man-fidget-spinners/400340787.html
 
-https://pt.dhgate.com/product/creative-hand-spinner-iron-man-fidget-spinners/400340787.html
-
+https://www.gyrofish.com.au/fidget-spinner-aluminium
 ### 2. Fidget cube
 
 The Fidget Cube is a small hand held-device(Known as fidget toy or stimulator toy).It has sensory tools on all sides:a switch,gears,a rolling metallic box,a small plastic joystick,a spinning disk,a worry stone,and five buttons.The cube is intended to provide an easy way to occupy one's hand and other senses,particularly for self-soothing or person who has the tendency to fidget.
