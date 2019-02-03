@@ -39,7 +39,7 @@ SI NO.|Observations from Lit.Survey|Requirements
 Objectives|Entertainment|Mobile|User-friendly|Rugged|Score
 -|-|-|-|-|-
 Entertainment|****|1|1|1|3
-User friendly|0|1|****|1|2
+User friendly/Safe|0|1|****|1|2
 Mobility|0|****|0|1|1
 Rugged|0|0|0|****|0
 
