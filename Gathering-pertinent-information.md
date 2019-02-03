@@ -24,6 +24,32 @@ Fig. 1 Leave me alone box
 Fig. 2 The Unplugger
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## DIRECT SOLUTIONS
 
 ### 1. Fidget spinner
@@ -36,7 +62,7 @@ A Fidget spinner is a toy that consists of a ball bearing in the centre of the m
 
 ### 2. Fidget cube
 
-The Fidget Cube is a small hand held-device(Known as fidget toy or stimulator toy).It has sensory tools on all sides:a switch,gears,a rolling metallic box,a small plastic joystic,a spinning disk,a worry stone,and five buttons.The cube is intended to provide an easy way to occupy one's hand and other senses,particularly for self-soothing or person who has the tendency to fidget.
+The Fidget Cube is a small hand held-device(Known as fidget toy or stimulator toy).It has sensory tools on all sides:a switch,gears,a rolling metallic box,a small plastic joystick,a spinning disk,a worry stone,and five buttons.The cube is intended to provide an easy way to occupy one's hand and other senses,particularly for self-soothing or person who has the tendency to fidget.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfSb_3EsZFNPBfokae3418YocAF1zqvc07KE54QHYvvOjrZqwPOg) 
 
@@ -46,9 +72,10 @@ Fig. 2 Fidget cube
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMA_0eUeZBKgnHBjp49fFXkeDFx6QgxibAuIfbPuoD5Xf1EIOXjQ)
 
-Fig. 3 Tradational massage chair
+Fig. 3 Traditional massage chair
 
 A massage chair is a chair designed for massages. Traditional massage chairs allow easy access to the head, shoulders, and back of a massage recipient, while robotic massage chairs use electronic vibrators and motors to provide a massage. 
+Nowadays there are Smart massage chairs which offer Intersound Technology to soothe and satiate your senses as you customize your massage by playing your favorite music using bluetooth.
 
 ## EXISTING SOLUTIONS               
 
@@ -56,7 +83,8 @@ A massage chair is a chair designed for massages. Traditional massage chairs all
 ### 1. Bluetooth Controlled LED Table     
 
 It is a 12 x 12 pixel screen in a coffee table that can be controlled via bluetooth and used as a cool room light/to play games on it. A software called Glediator is used to create animations for the LEDs. The LEDs can be controlled from a phone by installing the Arduino bluetooth controller app.               
-Some of the options in the Bluetooth menu are:             
+Some of the options in the Bluetooth menu are:           
+  
 1. SD Card - Plays animations stored on the SD card
 2. Tetris
 3. Snake
@@ -92,7 +120,7 @@ The hardware (the protoboard with the arduino and components) is made of lots of
 
     Fig. 5 LED cube
 
-An Anduino LED Cube is a fantastic project; it can be used as a decoration piece or used with other equipment like microphones or motion sensors for various applications. Basically an LED cube is a 3 dimensional cube made out of Light Emitting Diodes (LEDs). The Cube can be made in various ways but for this project, a simple setup is used that is controlled by an Arduino Uno microcontroller.
+An Arduino LED Cube is a fantastic project; it can be used as a decoration piece or used with other equipment like microphones or motion sensors for various applications. Basically an LED cube is a 3 dimensional cube made out of Light Emitting Diodes (LEDs). The Cube can be made in various ways but for this project, a simple setup is used that is controlled by an Arduino Uno microcontroller.
 
 ### 4. Arduino LED musical water fountain
 
@@ -126,11 +154,12 @@ Fig. 7 Arduino water fountain
 * https://youtu.be/EP2bWPwTVN4
 * https://youtu.be/FeiwwyLWPMo
 * https://youtu.be/YHNb84pfZGw
+
 ## COMPONENTS OF PROJECT
 
-### Component Table
+### Components Table
 
-S NO|Components or Parts used|Mechanism/working  principle identified|Links
+SI NO.|Components or Parts used|Mechanism/working  principle identified|Links
 -|-|-|-
 1|Arduino mega|The Arduino Uno board is a micro controller based on the ATmega328|	https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html
 2|DPDT Toggle switch|DPDT is a double pole double throw switch. It routes two separate circuits, connecting each of two inputs to one of two outputs|https://learn.sparkfun.com/tutorials/switch-basics/all
@@ -140,33 +169,6 @@ S NO|Components or Parts used|Mechanism/working  principle identified|Links
 6|1x Arduino Pro Micro|The Arduino Pro Mini is a microcontroller board based on the ATmega328. ... The Arduino Pro Miniis intended for semi-permanent installation in objects or exhibitions.|https://store.arduino.cc/usa/arduino-pro-mini
 7|1x OLED Display|An organic light-emitting diode (OLED) is a light-emitting diode (LED) in which the emissive ... AnOLED display can be driven with a passive-matrix (PMOLED) or ... 1 History. 1.1 The first practical OLEDs. 2 Working principle; 3 Carrie|https://randomnerdtutorials.com/guide-for-oled-display-with-arduino/
 		
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
