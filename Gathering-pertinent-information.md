@@ -131,23 +131,8 @@ Fig. 7 Arduino water fountain
 * https://youtu.be/FeiwwyLWPMo
 * https://youtu.be/YHNb84pfZGw
 ## COMPONENTS OF PROJECT
-USELESS BOX MACHINE : Motor,Circuit board,Snap switch,DPDT Toggle switch,Two color LED,Battery Holder,100 ohm and 220 ohm resistors,Laser cut acrylic motor mount,base with mounting screw holes and arm, Screws, washers and nut,Set of four acrylic mounting washers.
 
-USELESS BOX MACHINE CONTROLLED BY ARDUINO : Arduino Uno cardboard,3 servo motors,5 blue LEDs,2 green LEDs,1 red LEDs,3 switches,1 push button
-
-COKE PIANO : Cola cans,Arduino Leonardo,Mpr121
-
-DRUMSET WITH COKE : Multi-control board, USB cable, Cola cans, Alligator chip cable, Iron and copper wires, Wire stripper
-
-LED COFFEE TABLE : Arduino Mega Board,Bluetooth Module,Addressable LED Strip Light WS2812B,Infrared proximity sensors,
-Wood glue,Wood filler,Oil based paint,Rosewood stain 
-
-ARDUINO RGB LED CONTROL : Arduino,RGB LED,Bluetooth Module, Jumpers ,Breadboard, Smartphone
-
-MINI FOUNTAIN : 4x12V mini fountain,4 relay module, Arduino,12V power supply for the mini fountains,Female/Male to male jumper cables
-
-HANDHELD GAMING : 1x Arduino Pro Micro,1x OLED Display,6x Tactile Push Button,1x Piezo Speaker,1x Common Anode RGB LED
-
+### Component Table
 
 
 
