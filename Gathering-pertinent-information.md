@@ -34,19 +34,13 @@ A Fidget spinner is a toy that consists of a ball bearing in the centre of the m
 
                                                 Fig. 1 Fidget spinner
 
-### 2. RGB LED Cube
+### 2. Fidget cube
 
+The Fidget Cube is a small hand held-device(Known as fidget toy or stimulator toy).It has sensory tools on all sides:a switch,gears,a rolling metallic box,a small plastic joystic,a spinning disk,a worry stone,and five buttons.The cube is intended to provide an easy way to occupy one's hand and other senses,particularly for self-soothing or person who has the tendency to fidget.
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfSb_3EsZFNPBfokae3418YocAF1zqvc07KE54QHYvvOjrZqwPOg) 
 
-![](http://img.gunook.com/upload/8/e0/8e0170bf847368f674ad309702bba3c2_thumb.jpg)
-
-
-Fig. 2 4x4x4 RGB LED Cube
-
-Basically an LED cube is a 3 dimensional cube made up of Light Emitting Diodes (LEDs).
-The cube has 64 LEDs which make up it's 4 layers(positives) and 16 columns(negatives). These are all wired to a Arduino Uno. An Arduino is a single-board microcontroller, intended to make the application of interactive objects or environments more accessible. The code is programmed in such a way that the Arduino Uno can control the individual LEDs to display various patterns.
-
-[RGB LED Cube Demo](https://youtu.be/ly7p-gdOOjg)
+Fig. 2 Fidget cube 
 
 ## EXISTING SOLUTIONS               
 
@@ -84,19 +78,13 @@ The launchpad uses an arduino mega and a python script programmed with the PyAud
 The hardware (the protoboard with the arduino and components) is made of lots of transistors for 'body signal' amplification, so the coke can which is touched activates the transistor (BC548B NPN). The cokes are plugged in directly to the transistor's base with an wire. Then the arduino reads the data and sends it via serial to the python script.
  
 
-### 3.Ball on plate PID controller     
+### 3. Arduino LED cube
 
-![](https://i.ytimg.com/vi/K-F_T59ZDPw/hqdefault.jpg)      
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDdIdiXb0KMpQA9j2tUZBMebu8Fuu4talYj6q_OB5hrA2lEQ4JpA)    
 
-Fig. 5 Ball on plate PID controller
+    Fig. 5 LED cube
 
- [ball on plate PID controller](https://create.arduino.cc/projecthub/davidhamor/ball-and-plate-c48027)     
- 
- This system can move any ( heavier ) round element to any point of the surface to an accuracy of ± 1 mm.       
- System consists of 2 digital servo motors (Hitec HS-7955TG Ultra Torque), microcontroller Arduino MEGA 2560, and 4 wire 
- resistive touchscreen (7"). There is Linear-Quadratic (LQ) regulator with Kalman filter working as Linear-quadratic 
- estimator (LQE). 
-
+An Anduino LED Cube is a fantastic project; it can be used as a decoration piece or used with other equipment like microphones or motion sensors for various applications. Basically an LED cube is a 3 dimensional cube made out of Light Emitting Diodes (LEDs). The Cube can be made in various ways but for this project, a simple setup is used that is controlled by an Arduino Uno microcontroller.
 
 ### 4. Arduino LED musical water fountain
 
