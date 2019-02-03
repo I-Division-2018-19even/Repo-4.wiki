@@ -42,6 +42,14 @@ The Fidget Cube is a small hand held-device(Known as fidget toy or stimulator to
 
 Fig. 2 Fidget cube 
 
+### 3. Massage Chair machine
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMA_0eUeZBKgnHBjp49fFXkeDFx6QgxibAuIfbPuoD5Xf1EIOXjQ)
+
+Fig. 3 Tradational massage chair
+
+A massage chair is a chair designed for massages. Traditional massage chairs allow easy access to the head, shoulders, and back of a massage recipient, while robotic massage chairs use electronic vibrators and motors to provide a massage 
+
 ## EXISTING SOLUTIONS               
 
 
