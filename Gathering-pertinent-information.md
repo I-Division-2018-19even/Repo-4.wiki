@@ -169,23 +169,28 @@ SI NO.|Components or Parts used|Mechanism/working  principle identified|Links
 6|1x Arduino Pro Micro|The Arduino Pro Mini is a microcontroller board based on the ATmega328. ... The Arduino Pro Miniis intended for semi-permanent installation in objects or exhibitions.|https://store.arduino.cc/usa/arduino-pro-mini
 7|1x OLED Display|An organic light-emitting diode (OLED) is a light-emitting diode (LED) in which the emissive ... AnOLED display can be driven with a passive-matrix (PMOLED) or ... 1 History. 1.1 The first practical OLEDs. 2 Working principle; 3 Carrie|https://randomnerdtutorials.com/guide-for-oled-display-with-arduino/
 		
+## Description of Components
+
+### 1.Arduino Mega
+
+The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started. The Mega 2560 board is compatible with most shields designed for the Uno and the former boards Duemilanove or Diecimila.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwJGTNkA6e8SxecmtoJ926n1Fj3G8SH9KPgN3e293C4bBlEVy1)
 
 
+Fig. 1 Arduino Mega 2560
 
+https://store.arduino.cc/usa/arduino-mega-2560-rev3
 
+### 2.DPDT Toogle Switch
 
+A DPDT Toggle switch  is a component which controls the openness or closeness of an electric circuit. They allow control over current flow in a circuit (without having to actually get in there and manually cut or splice the wires). Switches are critical components in any circuit which requires user interaction or control.
+A switch can only exist in one of two states: open or closed. In the off state, a switch looks like an open gap in the circuit. This, in effect, looks like an open circuit, preventing current from flowing.
+In the on state, a switch acts just like a piece of perfectly-conducting wire. A short. This closes the circuit, turning the system “on” and allowing current to flow unimpeded through the rest of the system.
 
+![](https://cdn.sparkfun.com/r/600-600/assets/c/5/d/3/d/517eb719ce395f8f17000000.png)
 
-
-
-
-
-
-
-
-
-
-
+Fig. 2 DPDT Toogle switch
 
 
 
