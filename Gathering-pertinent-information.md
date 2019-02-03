@@ -201,21 +201,33 @@ A servomotor is a rotary actuator or linear actuator that allows for precise con
 Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop controlsystem.
 Servomotors are used in applications such as robotics, CNC machinery or automated manufacturing
 
-![](https://en.wikipedia.org/wiki/File:Servomotor.jpg)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_3dxYjBYQLkV5hoQitC-gPyFDU71XXxp_Tj4gdNK7YLuSnSFJKC_OYVQf)
 
 Fig 3. servo motor
 
+https://en.wikipedia.org/wiki/Servomotor
 
+### 4.Bread board
 
+A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing  In the 1970s the solderless breadboard  became available and nowadays the term "breadboard" is commonly used to refer to these.
+Because the solderless breadboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboards are also popular with students and in technological education. Older breadboard types did not have this property. A stripboard (Veroboard) and similar prototyping printed circuit boards, which are used to build semi-permanent soldered prototypes or one-offs, cannot easily be reused. A variety of electronic systems may be prototyped by using breadboards, from small analog and digital circuits to complete central processing units (CPUs).
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYuB4iBc5g-Qh65P-60OXcYlsBzenxEMlOSdhPZappUlxBPNHAyg)
 
+Fig. 4 Bread board
 
+https://solarbotics.com/product/21025/
 
+### 5.HC-05 module
 
+ HC-05 module is an easy to use Bluetooth SPP (Serial Port Protocol) module, designed for transparent wireless serial connection setup.
+Serial port Bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Data Rate) 3Mbps Modulation with complete 2.4GHz radio transceiver and baseband. It uses CSR Bluecore 04-External single chip Bluetooth system with CMOS technology and with AFH(Adaptive Frequency Hopping Feature). It has the footprint as small as 12.7mmx27mm. Hope it will simplify your overall design/development cycle.
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpAe8rse0jY5JNL_nwWte15iCj1F7iaM8Efq5LTFylBpecMpWT)
 
+Fig. 5 HC-05 module
 
-
+https://www.c-sharpcorner.com/uploadFile/167ad2/how-to-use-hc-05-bluetooth-module-with-arduino/
 
 
 
