@@ -142,8 +142,7 @@ S NO|Components or Parts used|Mechanism/working  principle identified|Links
 4|Bluetooth Module|The Bluetooth standard is based upon a master/slaveoperational mode. The term "piconet" is used to refer to the network formed by one device and all devices found within its range|	https://www.itead.cc/wiki/Serial_Port_Bluetooth_Module_(Master/Slave)_:_HC-05
 5|Breadboard|Breadboards are designed to work with through-hole electronic components. These components have long metal leads that are designed to be inserted through holes in a printed circuit board (PCB) that are plated with a thin copper coating, which allows the components' leads to be soldered to the board.|https://en.wikipedia.org/wiki/Breadboard
 6|1x Arduino Pro Micro|The Arduino Pro Mini is a microcontroller board based on the ATmega328. ... The Arduino Pro Miniis intended for semi-permanent installation in objects or exhibitions.|https://store.arduino.cc/usa/arduino-pro-mini
-1x OLED Display
-	An organic light-emitting diode (OLED) is a light-emitting diode (LED) in which the emissive ... AnOLED display can be driven with a passive-matrix (PMOLED) or ... 1 History. 1.1 The first practical OLEDs. 2 Working principle; 3 Carrie	https://randomnerdtutorials.com/guide-for-oled-display-with-arduino/
+7|1x OLED Display|An organic light-emitting diode (OLED) is a light-emitting diode (LED) in which the emissive ... AnOLED display can be driven with a passive-matrix (PMOLED) or ... 1 History. 1.1 The first practical OLEDs. 2 Working principle; 3 Carrie|https://randomnerdtutorials.com/guide-for-oled-display-with-arduino/
 		
 
 
