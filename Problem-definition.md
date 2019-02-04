@@ -46,14 +46,15 @@ Rugged|0|0|0|0|****|0
 
 
 ## List of objectives
-1. The useless machine made must be entertaining.
-2. The useless machine must be harmless(No sharp edges or functions that can hurt people).
-3. The useless machine must be mobile(It can be moved or displaced from one place to other).
-4. The useless machine must be rugged(It must be made with components such that it has a long life).
+1. The useless machine made must be stress relieving.
+2. The useless machine made must be entertaining.
+3. The useless machine must be harmless(No sharp edges or functions that can hurt people).
+4. The useless machine must be mobile(It can be moved or displaced from one place to other).
+5. The useless machine must be rugged(It must be made with components such that it has a long life).
 
 ### Problem definition version 1.1
 
-"Design an innovative useless machine as an entertainment source which is safe,mobile and rugged."
+Design an innovative useless machine which can be used as stress reliever and also  entertainment source which is safe,mobile and rugged. 
 
 
 
@@ -67,7 +68,7 @@ Rugged|0|0|0|0|****|0
  
 ### Problem definition version 1.2
 
-"Design an innovative useless machine as an entertainment source which is safe,mobile and rugged. It should not exceed a weight of 3 kg with a size of less than 3 cubic feet and it should have a battery backup of at least 3 hours. It can be used by only one user at a time. Also the cost of the machine should not exceed 4000 rupees."
+"Design an innovative useless machine which can be used as stress reliever and also  entertainment source which is safe,mobile and rugged.  It should not exceed a weight of 3 kg with a size of less than 3 cubic feet and it should have a battery backup of at least 3 hours. It can be used by only one user at a time. Also the cost of the machine should not exceed 4000 rupees."
 
 
 
