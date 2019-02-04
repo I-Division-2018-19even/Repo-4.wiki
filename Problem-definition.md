@@ -12,7 +12,7 @@
 
 SI NO.|Question|Answer|Category
 -|-|-|-
-1|What is the purpose of the machine?|To entertain and to relieve stress|Objective
+1|What is the purpose of the machine?|To relieve stress and entertain|Objective
 2|Should the machine be mobile or stationary?|Mobile|Objective
 3|Should it have any movable components?|Yes|Objective
 4|What age group do the targeted users belong to?|Above 22 years|Objective
@@ -36,12 +36,13 @@ SI NO.|Observations from Lit. Survey|Requirements
 
 ## Pairwise Comparison Chart
 
-Objectives|Entertainment|Mobility|Safety|Rugged|Score
--|-|-|-|-|-
-Entertainment|****|1|1|1|3
-Mobility|0|****|0|1|1
-Safety|0|1|****|1|2
-Rugged|0|0|0|****|0
+Objectives|Stress Relief|Entertainment|Mobility|Safety|Rugged|Score
+-|-|-|-|-|-|-
+Stress Relief|****|1|1|1|1|4
+Entertainment|0|****|1|1|1|3
+Mobility|0|0|****|0|1|1
+Safety|0|0|1|****|1|2
+Rugged|0|0|0|0|****|0
 
 
 ## List of objectives
@@ -79,4 +80,4 @@ Rugged|0|0|0|****|0
 
 ### Problem definition version 1.3
 
-"Design an innovative useless machine as an entertainment source which is safe,mobile and rugged. It should not exceed a weight of 3 kg with a size of less than 3 cubic feet and a battery backup of at least 3 hours. It can be used by only one user at a time. Also the cost of the machine should not exceed 4000 rupees. The machine should work on the power supplied to it by a battery and continuous interaction between the user and the machine. Also it must have some additional features like playing music or an LED lighting system."
+"Design an innovative useless machine which can be used as stress reliever and also  entertainment source which is safe,mobile and rugged. It should not exceed a weight of 3 kg with a size of less than 3 cubic feet and a battery backup of at least 3 hours. It can be used by only one user at a time. Also the cost of the machine should not exceed 4000 rupees. The machine should work on the power supplied to it by a battery and continuous interaction between the user and the machine. Also it must have some additional features like playing music or an LED lighting system."
