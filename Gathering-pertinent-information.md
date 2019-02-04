@@ -237,7 +237,7 @@ SI NO.|Component|Cost in rupees
 2|DC motors|400
 3|Jumper Wires|100
 4|PVC|100
-5|Wood board|100
+5|Breadboard|100
 6|LED Bulbs|20
 7|Battery|400
 8|IR sensors|60
