@@ -74,11 +74,12 @@ Design an innovative useless machine which can be used as stress reliever and al
 
 ## List of functions
 
-1. The machine should interact continuously with the user.
-2. The machine should work on the power supplied by a battery.
-3. The machine should contain additional features like playing music or an LED lighting system.
+1. The machine should ask the user to complete some task.
+2. The machine should have a writing board for interaction.
+3. The machine should work on the power supplied by a battery.
+4. The machine should contain additional features like playing music or an LED lighting system.
 
 
 ### Problem definition version 1.3
 
-"Design an innovative useless machine which can be used as stress reliever and also  entertainment source which is safe,mobile and rugged. It should not exceed a weight of 3 kg with a size of less than 3 cubic feet and a battery backup of at least 3 hours. It can be used by only one user at a time. Also the cost of the machine should not exceed 4000 rupees. The machine should work on the power supplied to it by a battery and continuous interaction between the user and the machine. Also it must have some additional features like playing music or an LED lighting system."
+"Design an innovative useless machine which can be used as stress reliever and also  entertainment source which is safe,mobile and rugged. It should not exceed a weight of 3 kg with a size of less than 3 cubic feet and a battery backup of at least 3 hours. It can be used by only one user at a time. Also the cost of the machine should not exceed 4000 rupees. The machine should ask the user to complete some task and it should have a writing board for interaction.The machine should work on the power supplied to it by a battery and continuous interaction between the user and the machine. Also it must have some additional features like playing music or an LED lighting system."
