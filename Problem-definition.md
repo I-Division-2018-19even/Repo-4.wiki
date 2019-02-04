@@ -33,7 +33,7 @@ SI NO.|Observations from Lit. Survey|Requirements
 2|Based on the size of the useless machine|Size should be less than 3 cubic feet
 3|Based on the basic function of the machine|It should be user friendly
 4|Based on the materials used in useless machine|It should be rugged
-
+5|Based on the stress caused in employees and how to relieve that stress|To distract them from their workload for some time while also entertaining them
 ## Pairwise Comparison Chart
 
 Objectives|Stress Relief|Entertainment|Mobility|Safety|Rugged|Score
