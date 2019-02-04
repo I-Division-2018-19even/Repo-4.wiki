@@ -9,7 +9,7 @@ There is a need for an innovative useless machine as an entertainment source in 
 
 ## INTRODUCTION                     
 
-A useless machine is a device which has a function but no direct purpose. It may be intended to make a philosophical point, as an amusing engineering hack, or as an intellectual joke.      
+A useless machine is a device which has a function but no direct purpose. It may be intended to make a philosophical point, as an amusing engineering hack, or as an intellectual joke.In many work spaces there is a lot of frustration and stress so the employees are not able to give the best performance to the company they are working in, so we are making a useless machine to relieve their stress so that they can work better.       
 The most well-known "useless machines" are those inspired by Marvin Minsky's design, in which the device's sole function is to switch itself off by operating its own off switch and is known as the leave me alone box.Another example of an useless machine is the Unplugger which once activated crawls across the floor until it yanks its own cord out of the wall. More elaborate devices and novelty toys, having some obvious function or entertainment value, have been based on these simple useless machines.           
     
 
