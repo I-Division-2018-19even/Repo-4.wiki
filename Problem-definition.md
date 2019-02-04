@@ -2,7 +2,7 @@
 
 1.Need statement: **"Useless Machine"**
 
-2.Designers: **Ayush utsav(919),Isha Bhandary(923),Madhushree Joshi(972),Ganesh V Akkimardi(968),Anup Sharanappa Hadalageri(901)**
+2.Designers: **Anup Sharanappa Hadalageri(901),Ayush utsav(919),Isha Bhandary(923),Ganesh V Akkimardi(968),Madhushree Joshi(972)**
 
 3.Client: **Prof. Manikanta Pujar**
 
@@ -29,8 +29,8 @@ SI NO.|Question|Answer|Category
 
 SI NO.|Observations from Lit. Survey|Requirements
 -|-|-
-1|Based on the weight of the useless machine|Should not exceed 3 kg
-2|Based on the size of the useless machine|It should be upto 4 feet in length
+1|Based on the weight of the useless machine|Weight should not exceed 3 kg
+2|Based on the size of the useless machine|Size should be less than 3 cubic feet
 3|Based on the basic function of the machine|It should be user friendly
 4|Based on the materials used in useless machine|It should be rugged
 
@@ -61,17 +61,17 @@ Rugged|0|0|0|****|0
 1. Cost of the machine cannot exceed 4000 rupees.
 2. It should have at least 3 hours battery backup.
 3. The weight of the useless machine should not exceed 3 kg.
-4. The size of the useless machine should be up to 4 feet in length.
+4. The size of the useless machine should be less than 3 cubic feet.
  
 ### Problem definition version 1.2
 
-"Design an innovative useless machine as an entertainment source which is safe,mobile and rugged. It should not exceed a weight of 3 kg with a size of up to 4 feet in length and it should have a battery backup of at least 3 hours. Also the cost of the machine should not exceed 4000 rupees."
+"Design an innovative useless machine as an entertainment source which is safe,mobile and rugged. It should not exceed a weight of 3 kg with a size of less than 3 cubic feet and it should have a battery backup of at least 3 hours. Also the cost of the machine should not exceed 4000 rupees."
 
 
 
 ## List of functions
 
-1. The useless machine should be used by only one user at a time.
+1. The useless machine should engage only one user at a time.
 2. The machine should interact continuously with the user.
 3. The machine should work on the power supplied by a battery.
 4. The machine should contain additional features like playing music or an LED lighting system.
@@ -79,4 +79,4 @@ Rugged|0|0|0|****|0
 
 ### Problem definition version 1.3
 
-"Design an innovative useless machine as an entertainment source which is safe,mobile and rugged. It should not exceed a weight of 3 kg with a size of up to 4 feet in length and a battery backup of at least 3 hours. Also the cost of the machine should not exceed 4000 rupees. The machine should work on the power supplied to it by a battery and it should be used by only one user at a time with continuous interaction between the user and the machine. Also it must have some additional features like playing music or an LED lighting system."
+"Design an innovative useless machine as an entertainment source which is safe,mobile and rugged. It should not exceed a weight of 3 kg with a size of less than 3 cubic feet and a battery backup of at least 3 hours. Also the cost of the machine should not exceed 4000 rupees. The machine should work on the power supplied to it by a battery and it should be used by only one user at a time with continuous interaction between the user and the machine. Also it must have some additional features like playing music or an LED lighting system."
