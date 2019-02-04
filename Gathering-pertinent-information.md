@@ -90,7 +90,7 @@ Some of the options in the Bluetooth menu are:
 ![](https://i.pinimg.com/564x/28/d9/f0/28d9f0515f3342f76767b9114424441d.jpg)       
 
 
-Fig. 6 Bluetooth Controlled LED Table[5]   
+Fig. 5 Bluetooth Controlled LED Table[5]   
 
 
 
@@ -98,7 +98,7 @@ Fig. 6 Bluetooth Controlled LED Table[5]
 
 ![](http://i1.wp.com/crazymakerprojects.capnfatz.com/wp-content/uploads/2015/05/Arduino-Coke-Piano.jpg)      
 
-Fig. 7 Coke Piano[6]     
+Fig. 6 Coke Piano[6]     
 
 [Coke Piano video](https://youtu.be/Ttm62RBdOuo)         
 
@@ -113,7 +113,7 @@ The hardware (the protoboard with the arduino and components) is made of lots of
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDdIdiXb0KMpQA9j2tUZBMebu8Fuu4talYj6q_OB5hrA2lEQ4JpA)    
 
-Fig. 8 LED cube[7]
+Fig. 7 LED cube[7]
 
 
 
@@ -125,7 +125,7 @@ An Arduino LED Cube is a fantastic project; it can be used as a decoration piece
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSREjTQOPS_BtUNV3iv1McNMxkcZJl812MymijjcrRCVDR8Uh2roA)
 
 
- Fig. 9 Arduino LED water fountain[8]
+ Fig. 8 Arduino LED water fountain[8]
 
 [LED fountain show](https://www.youtube.com/watch?v=exPk8KZzVXw)
 
@@ -138,7 +138,7 @@ corresponding LED light which is assigned to the solenoid lights up-when the val
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJJO-7Qy-UbOvmfjVbrHtYvctA1YysubcgOhTd9nhs4aJPMIE14g)
 
-Fig. 10 Arduino water fountain[9]
+Fig. 9 Arduino water fountain[9]
 
 [Mini fountain show](https://www.youtube.com/watch?v=EP2bWPwTVN4)
 
@@ -178,7 +178,7 @@ The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwJGTNkA6e8SxecmtoJ926n1Fj3G8SH9KPgN3e293C4bBlEVy1)
 
 
-Fig. 11 Arduino Mega 2560[10]
+Fig. 10 Arduino Mega 2560[10]
 
 
 
@@ -190,7 +190,7 @@ In the on state, a switch acts just like a piece of perfectly-conducting wire. A
 
 ![](https://cdn.sparkfun.com/r/600-600/assets/c/5/d/3/d/517eb719ce395f8f17000000.png)
 
-Fig. 12 DPDT Toogle switch[11]
+Fig. 11 DPDT Toogle switch[11]
 
 
 
@@ -203,7 +203,7 @@ Servomotors are used in applications such as robotics, CNC machinery or automate
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_3dxYjBYQLkV5hoQitC-gPyFDU71XXxp_Tj4gdNK7YLuSnSFJKC_OYVQf)
 
-Fig 13. Servo motor[12]
+Fig 12. Servo motor[12]
 
 
 ### 4.Bread board
@@ -213,7 +213,7 @@ Because the solderless breadboard does not require soldering, it is reusable. Th
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYuB4iBc5g-Qh65P-60OXcYlsBzenxEMlOSdhPZappUlxBPNHAyg)
 
-Fig. 14 Bread board[13]
+Fig. 13 Bread board[13]
 
 
 
@@ -224,7 +224,7 @@ Serial port Bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Dat
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpAe8rse0jY5JNL_nwWte15iCj1F7iaM8Efq5LTFylBpecMpWT)
 
-Fig. 15 HC-05 module[14]
+Fig. 14 HC-05 module[14]
 
 
 
