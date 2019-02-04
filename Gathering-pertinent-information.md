@@ -71,15 +71,6 @@ The Fidget Cube is a small hand held-device(Known as fidget toy or stimulator to
 Fig. 4 Fidget cube [4]
 
 
-### 3. Massage Chair machine
-
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMA_0eUeZBKgnHBjp49fFXkeDFx6QgxibAuIfbPuoD5Xf1EIOXjQ)
-
-Fig. 5 Traditional massage chair[5]
-
-A massage chair is a chair designed for massages. Traditional massage chairs allow easy access to the head, shoulders, and back of a massage recipient, while robotic massage chairs use electronic vibrators and motors to provide a massage. 
-Nowadays there are Smart massage chairs which offer Intersound Technology to soothe and satiate your senses as you customize your massage by playing your favorite music using bluetooth.
-
 ## EXISTING SOLUTIONS               
 
 
@@ -99,7 +90,7 @@ Some of the options in the Bluetooth menu are:
 ![](https://i.pinimg.com/564x/28/d9/f0/28d9f0515f3342f76767b9114424441d.jpg)       
 
 
-Fig. 6 Bluetooth Controlled LED Table[6]   
+Fig. 6 Bluetooth Controlled LED Table[5]   
 
 
 
@@ -107,7 +98,7 @@ Fig. 6 Bluetooth Controlled LED Table[6]
 
 ![](http://i1.wp.com/crazymakerprojects.capnfatz.com/wp-content/uploads/2015/05/Arduino-Coke-Piano.jpg)      
 
-Fig. 7 Coke Piano[7]     
+Fig. 7 Coke Piano[6]     
 
 [Coke Piano video](https://youtu.be/Ttm62RBdOuo)         
 
@@ -122,7 +113,7 @@ The hardware (the protoboard with the arduino and components) is made of lots of
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDdIdiXb0KMpQA9j2tUZBMebu8Fuu4talYj6q_OB5hrA2lEQ4JpA)    
 
-Fig. 8 LED cube[8]
+Fig. 8 LED cube[7]
 
 
 
@@ -134,7 +125,7 @@ An Arduino LED Cube is a fantastic project; it can be used as a decoration piece
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSREjTQOPS_BtUNV3iv1McNMxkcZJl812MymijjcrRCVDR8Uh2roA)
 
 
- Fig. 9 Arduino LED water fountain[9]
+ Fig. 9 Arduino LED water fountain[8]
 
 [LED fountain show](https://www.youtube.com/watch?v=exPk8KZzVXw)
 
@@ -147,7 +138,7 @@ corresponding LED light which is assigned to the solenoid lights up-when the val
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJJO-7Qy-UbOvmfjVbrHtYvctA1YysubcgOhTd9nhs4aJPMIE14g)
 
-Fig. 10 Arduino water fountain[10]
+Fig. 10 Arduino water fountain[9]
 
 [Mini fountain show](https://www.youtube.com/watch?v=EP2bWPwTVN4)
 
@@ -187,7 +178,7 @@ The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwJGTNkA6e8SxecmtoJ926n1Fj3G8SH9KPgN3e293C4bBlEVy1)
 
 
-Fig. 11 Arduino Mega 2560[11]
+Fig. 11 Arduino Mega 2560[10]
 
 
 
@@ -199,7 +190,7 @@ In the on state, a switch acts just like a piece of perfectly-conducting wire. A
 
 ![](https://cdn.sparkfun.com/r/600-600/assets/c/5/d/3/d/517eb719ce395f8f17000000.png)
 
-Fig. 12 DPDT Toogle switch[12]
+Fig. 12 DPDT Toogle switch[11]
 
 
 
@@ -212,7 +203,7 @@ Servomotors are used in applications such as robotics, CNC machinery or automate
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_3dxYjBYQLkV5hoQitC-gPyFDU71XXxp_Tj4gdNK7YLuSnSFJKC_OYVQf)
 
-Fig 13. Servo motor[13]
+Fig 13. Servo motor[12]
 
 
 ### 4.Bread board
@@ -222,7 +213,7 @@ Because the solderless breadboard does not require soldering, it is reusable. Th
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYuB4iBc5g-Qh65P-60OXcYlsBzenxEMlOSdhPZappUlxBPNHAyg)
 
-Fig. 14 Bread board[14]
+Fig. 14 Bread board[13]
 
 
 
@@ -233,7 +224,7 @@ Serial port Bluetooth module is fully qualified Bluetooth V2.0+EDR (Enhanced Dat
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpAe8rse0jY5JNL_nwWte15iCj1F7iaM8Efq5LTFylBpecMpWT)
 
-Fig. 15 HC-05 module[15]
+Fig. 15 HC-05 module[14]
 
 
 
@@ -286,12 +277,12 @@ Total:- Rs 2010/-
 
 
 References
-1.	https://en.wikipedia.org/wiki/Useless_machine
-2.	https://www.instructables.com/id/Arduino-LED-Coffee-Table/?utm_source=newsletter&utm_medium=email
-3.	https://www.youtube.com/watch?v=Ttm62RBdOuo&feature=youtu.be
-4.	https://create.arduino.cc/projecthub/davidhamor/ball-and-plate-c48027
-5.	https://create.arduino.cc/projecthub/davidhamor/ball-and-plate-c48027
-6.	https://www.instructables.com/id/4x4x4-LED-Cube-Arduino-Uno/
+1.  https://en.wikipedia.org/wiki/Useless_machine
+2.  https://www.instructables.com/id/Arduino-LED-Coffee-Table/?utm_source=newsletter&utm_medium=email
+3.  https://www.youtube.com/watch?v=Ttm62RBdOuo&feature=youtu.be
+4.  https://create.arduino.cc/projecthub/davidhamor/ball-and-plate-c48027
+5.  https://create.arduino.cc/projecthub/davidhamor/ball-and-plate-c48027
+6.  https://www.instructables.com/id/4x4x4-LED-Cube-Arduino-Uno/
 7.  https://solarbotics.com/product/21025/
 8.  https://www.c-sharpcorner.com/uploadFile/167ad2/how-to-use-hc-05-bluetooth-module-with-arduino/
 9.  https://en.wikipedia.org/wiki/Servomotor
@@ -306,26 +297,24 @@ References
 
 [3]  https://pt.dhgate.com/product/creative-hand-spinner-iron-man-fidget-spinners/400340787.html   https://www.gyrofish.com.au/fidget-spinner-aluminium
 
-[4]  https://www.amazon.in/Toyzstation-Anti-Stress-Anti-anxiety-Children-Reliever/dp/B075HXD8L2
+[4]  https://www.amazon.in/Toyzstation-Anti-Stress-Anti-anxiety-Children-Reliever/dp/B075HXD8L
 
-[5]  http://chinaflame.sell.everychina.com/p-90668605-intelligence-luxury-massage-chair-office-massage-chair-leisure-massage-chair.html
+[5]  https://i.pinimg.com/564x/28/d9/f0/28d9f0515f3342f76767b9114424441d.jpg
 
-[6]  https://i.pinimg.com/564x/28/d9/f0/28d9f0515f3342f76767b9114424441d.jpg
+[6]   http://i1.wp.com/crazymakerprojects.capnfatz.com/wp-content/uploads/2015/05/Arduino-Coke-Piano.jpg
 
-[7]   http://i1.wp.com/crazymakerprojects.capnfatz.com/wp-content/uploads/2015/05/Arduino-Coke-Piano.jpg
+[7]   https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDdIdiXb0KMpQA9j2tUZBMebu8Fuu4talYj6q_OB5hrA2lEQ4JpA)
 
-[8]   https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDdIdiXb0KMpQA9j2tUZBMebu8Fuu4talYj6q_OB5hrA2lEQ4JpA)
+[8]   https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSREjTQOPS_BtUNV3iv1McNMxkcZJl812MymijjcrRCVDR8Uh2roA
 
-[9]   https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSREjTQOPS_BtUNV3iv1McNMxkcZJl812MymijjcrRCVDR8Uh2roA
+[9]  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJJO-7Qy-UbOvmfjVbrHtYvctA1YysubcgOhTd9nhs4aJPMIE14g
 
-[10]  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJJO-7Qy-UbOvmfjVbrHtYvctA1YysubcgOhTd9nhs4aJPMIE14g
+[10]  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwJGTNkA6e8SxecmtoJ926n1Fj3G8SH9KPgN3e293C4bBlEVy1
 
-[11]  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwJGTNkA6e8SxecmtoJ926n1Fj3G8SH9KPgN3e293C4bBlEVy1
+[11]  https://cdn.sparkfun.com/r/600-600/assets/c/5/d/3/d/517eb719ce395f8f17000000.png
 
-[12]  https://cdn.sparkfun.com/r/600-600/assets/c/5/d/3/d/517eb719ce395f8f17000000.png
+[12]  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_3dxYjBYQLkV5hoQitC-gPyFDU71XXxp_Tj4gdNK7YLuSnSFJKC_OYVQf
 
-[13]  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_3dxYjBYQLkV5hoQitC-gPyFDU71XXxp_Tj4gdNK7YLuSnSFJKC_OYVQf
+[13]  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYuB4iBc5g-Qh65P-60OXcYlsBzenxEMlOSdhPZappUlxBPNHAyg
 
-[14]  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYuB4iBc5g-Qh65P-60OXcYlsBzenxEMlOSdhPZappUlxBPNHAyg
-
-[15]  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpAe8rse0jY5JNL_nwWte15iCj1F7iaM8Efq5LTFylBpecMpWT
+[14]  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpAe8rse0jY5JNL_nwWte15iCj1F7iaM8Efq5LTFylBpecMpWT
