@@ -1,0 +1,47 @@
+# CONCEPT GENERATION
+
+## PROBLEM DEFINITION
+
+"Design an innovative useless machine which can be used as a stress reliever and also as an entertainment source which is safe,mobile and rugged. It should not exceed a weight of 3 kg with a size of less than 3 cubic feet and have a battery backup of at least 3 hours. It can be used by only one user at a time. Also the cost of the machine should not exceed 4000 rupees. The machine should ask the user to complete some task and it should have a writing board for interaction.The machine should work on the power supplied to it by a battery and there should be continuous interaction between the user and the machine. Also it must have some additional features like playing music or an LED lighting system."
+
+## BLACK BOX
+
+## LIST OF MAIN FUNCTIONS
+1. Erasing
+2. Popup
+3. LED lights
+4. Sense input(writing)
+
+## User Interaction
+Step NO.| User Action |System Behavior
+-|-|-
+1|Switches on machine|Machine turns on
+2|                   |Sends information
+3|                   |Displays message
+4|Writes on writing board|Senses the writing
+5|                   |Sends information
+6|                   |Moves mechanical arm
+7|                   |Erases the writing
+8|                   |Music plays
+9|Writes again|Senses the writing
+10|            |Sends information
+11|            |A popup comes
+12|            |Moves mechanical arm
+13|            |Erases the writing
+14|            |Music plays
+15|Writes again|Senses the writing
+16|            |Sends information
+17|            |LED lights to distract user
+18|            |Moves mechanical arm
+19|            |Erases the writing
+20|            |Music plays
+
+## FUNCTIONAL TREE
+
+
+## GLASS BOX
+
+## MORPHOLOGICAL CHART
+
+SI NO.|FUNCTION|MEANS 1|MEANS 2|MEANS 3|MEANS 4
+-|-|-|-|-|-
