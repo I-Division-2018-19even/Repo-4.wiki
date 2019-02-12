@@ -19,25 +19,25 @@
 Step NO.| User Action |System Behavior
 -|-|-
 1|Switches on machine|Machine turns on
-2|                   |Sends information
-3|                   |Displays message
+2|       -            |Sends information
+3|       -            |Displays message
 4|Writes on writing board|Senses the writing
-5|                   |Sends information
-6|                   |Moves mechanical arm
-7|                   |Erases the writing
-8|                   |Music plays
+5|       -            |Sends information
+6|       -            |Moves mechanical arm
+7|       -            |Erases the writing
+8|       -            |Music plays
 9|Writes again|Senses the writing
-10|            |Sends information
-11|            |A popup comes
-12|            |Moves mechanical arm
-13|            |Erases the writing
-14|            |Music plays
+10|      -      |Sends information
+11|      -      |A popup comes
+12|      -      |Moves mechanical arm
+13|      -      |Erases the writing
+14|      -      |Music plays
 15|Writes again|Senses the writing
-16|            |Sends information
-17|            |LED lights to distract user
-18|            |Moves mechanical arm
-19|            |Erases the writing
-20|            |Music plays
+16|      -      |Sends information
+17|      -      |LED lights to distract user
+18|      -      |Moves mechanical arm
+19|      -      |Erases the writing
+20|      -      |Music plays
 
 ## FUNCTIONAL TREE
 
