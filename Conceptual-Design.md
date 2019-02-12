@@ -62,3 +62,5 @@ SI NO.|FUNCTION|MEANS 1|MEANS 2|MEANS 3|MEANS 4
 
 
 ## Design 4
+![20190213_003715](https://user-images.githubusercontent.com/46929704/52662251-cfeb9c00-2f29-11e9-939b-42b82fc0447c.jpg)
+
