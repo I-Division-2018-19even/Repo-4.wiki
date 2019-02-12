@@ -6,6 +6,9 @@
 
 ## BLACK BOX
 
+![screenshot_20190213-001214_word](https://user-images.githubusercontent.com/46929704/52659974-a3815100-2f24-11e9-902d-d20b462d7bcc.jpg)
+
+
 ## LIST OF MAIN FUNCTIONS
 1. Erasing
 2. Popup
