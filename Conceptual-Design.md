@@ -59,9 +59,8 @@ SI NO.|FUNCTION|MEANS 1|MEANS 2|MEANS 3|MEANS 4
 ## Design 2
 ![img-20190212-wa0014](https://user-images.githubusercontent.com/46929704/52662535-7a63bf00-2f2a-11e9-8961-b7f3414ec781.jpg)
 
-
 ## Design 3
-
+![img-20190212-wa0001](https://user-images.githubusercontent.com/46929704/52662634-b9921000-2f2a-11e9-8e09-4d02499cb255.jpg)
 
 ## Design 4
 ![20190213_003715](https://user-images.githubusercontent.com/46929704/52662251-cfeb9c00-2f29-11e9-939b-42b82fc0447c.jpg)
