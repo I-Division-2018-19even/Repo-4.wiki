@@ -57,7 +57,7 @@ SI NO.|FUNCTION|MEANS 1|MEANS 2|MEANS 3|MEANS 4
 ![20190213_003659](https://user-images.githubusercontent.com/46929704/52661802-d3caee80-2f28-11e9-9ac0-7e7882f02ca0.jpg)
 
 ## Design 2
-![img-20190212-wa0014](https://user-images.githubusercontent.com/46929704/52662535-7a63bf00-2f2a-11e9-8961-b7f3414ec781.jpg)
+![img-20190213-wa0006](https://user-images.githubusercontent.com/46929704/52663295-543f1e80-2f2c-11e9-9229-523e3a21faa3.jpg)
 
 ## Design 3
 ![img-20190212-wa0001](https://user-images.githubusercontent.com/46929704/52662634-b9921000-2f2a-11e9-8e09-4d02499cb255.jpg)
