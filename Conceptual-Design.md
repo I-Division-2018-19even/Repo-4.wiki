@@ -6,7 +6,8 @@
 
 ## BLACK BOX
 
-![screenshot_20190213-001214_word](https://user-images.githubusercontent.com/46929704/52659974-a3815100-2f24-11e9-902d-d20b462d7bcc.jpg)
+![screenshot_20190213-001214_word](https://user-images.githubusercontent.com/46929704/52660158-168ac780-2f25-11e9-9131-e0b0efde0e21.jpg)
+
 
 
 ## LIST OF MAIN FUNCTIONS
