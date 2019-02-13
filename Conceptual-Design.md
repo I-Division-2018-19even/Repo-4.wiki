@@ -40,6 +40,8 @@ Step NO.| User Action |System Behavior
 20|      -      |Music plays
 
 ## FUNCTIONAL TREE
+![screenshot 3](https://user-images.githubusercontent.com/46931429/52682813-c59bc300-2f66-11e9-9a61-0e0c1ec8a6a5.png)
+
 
 
 ## GLASS BOX
