@@ -49,7 +49,8 @@ Step NO.| User Action |System Behavior
 
 
 ## MORPHOLOGICAL CHART
-![screenshot 4](https://user-images.githubusercontent.com/46931429/52683086-ba956280-2f67-11e9-919b-62e0918a19a3.png)
+![screenshot 6](https://user-images.githubusercontent.com/46931429/52684445-4f9a5a80-2f6c-11e9-9ec8-6c764a44a64c.png)
+
 
 # Concept Designs
 
