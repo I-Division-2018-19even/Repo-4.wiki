@@ -5,7 +5,8 @@
 "Design an innovative useless machine which can be used as a stress reliever and also as an entertainment source which is safe,mobile and rugged. It should not exceed a weight of 3 kg with a size of less than 3 cubic feet and have a battery backup of at least 3 hours. It can be used by only one user at a time. Also the cost of the machine should not exceed 4000 rupees. The machine should ask the user to complete some task and it should have a writing board for interaction.The machine should work on the power supplied to it by a battery and there should be continuous interaction between the user and the machine. Also it must have some additional features like playing music or an LED lighting system."
 
 ## BLACK BOX
-![capture](https://user-images.githubusercontent.com/46947505/52686796-524d7d80-2f75-11e9-94fb-7b108bb54309.PNG)
+![screenshot_20190213-001214_word](https://user-images.githubusercontent.com/46929704/52660158-168ac780-2f25-11e9-9131-e0b0efde0e21.jpg)
+
 
 
 ## LIST OF MAIN FUNCTIONS
@@ -62,12 +63,12 @@ Step NO.| User Action |System Behavior
 5|      -      |Music plays
 
 ## FUNCTIONAL TREE
-![capture 2](https://user-images.githubusercontent.com/46947505/52687419-d6086980-2f77-11e9-9d03-ed00360e33eb.PNG)
+![screenshot 3](https://user-images.githubusercontent.com/46931429/52682813-c59bc300-2f66-11e9-9a61-0e0c1ec8a6a5.png)
+
 
 
 ## GLASS BOX
-![capture](https://user-images.githubusercontent.com/46934784/52687307-42369d80-2f77-11e9-9064-99a3ec1e2e04.PNG)
-
+![screenshot 5](https://user-images.githubusercontent.com/46931429/52683810-106b0a00-2f6a-11e9-8d00-e8b2badaf8be.png)
 
 
 ## MORPHOLOGICAL CHART
