@@ -28,13 +28,12 @@ Step NO.| User Action |System Behavior
 2. Mobility
 
 Step NO.| User Action |System Behavior
-
 -|-|-
-
 1|Instruct the device to move|Read the instruction
 -|      -                    |Move in the specified direction
 
 3.Erasing
+
 Step NO.| User Action |System Behavior
 -|-|-
 1|Writes on writing board|Senses the writing
@@ -43,9 +42,9 @@ Step NO.| User Action |System Behavior
 4|       -            |Music plays
 
 4. Scaring the user
+
 Step NO.| User Action |System Behavior
 -|-|-
-
 1|Writes on writing board|Senses the writing
 2|      -      |Sends information
 3|      -      |Scares user
@@ -55,9 +54,7 @@ Step NO.| User Action |System Behavior
 5. Irritate user
 
 Step NO.| User Action |System Behavior
-
 -|-|-
-
 1|Writes on writing board|Senses the writing
 2|      -      |Sends information
 3|      -      |Irritates user
