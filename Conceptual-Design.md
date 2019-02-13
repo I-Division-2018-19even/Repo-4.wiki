@@ -49,9 +49,7 @@ Step NO.| User Action |System Behavior
 
 
 ## MORPHOLOGICAL CHART
-
-SI NO.|FUNCTION|MEANS 1|MEANS 2|MEANS 3|MEANS 4
--|-|-|-|-|-
+![screenshot 4](https://user-images.githubusercontent.com/46931429/52683086-ba956280-2f67-11e9-919b-62e0918a19a3.png)
 
 # Concept Designs
 
