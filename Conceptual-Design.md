@@ -11,33 +11,59 @@
 
 ## LIST OF MAIN FUNCTIONS
 1. Erasing
-2. Popup
-3. LED lights
+2. Scaring the user
+3. Irritating user
 4. Sense input(writing)
+5. Mobility
 
 ## User Interaction
+
+1.Switch on/off
+
 Step NO.| User Action |System Behavior
 -|-|-
-1|Switches on machine|Machine turns on
+1|Switches on machine|Machine powers on
 2|       -            |Sends information
 3|       -            |Displays message
-4|Writes on writing board|Senses the writing
-5|       -            |Sends information
-6|       -            |Moves mechanical arm
-7|       -            |Erases the writing
-8|       -            |Music plays
-9|Writes again|Senses the writing
-10|      -      |Sends information
-11|      -      |A popup comes
-12|      -      |Moves mechanical arm
-13|      -      |Erases the writing
-14|      -      |Music plays
-15|Writes again|Senses the writing
-16|      -      |Sends information
-17|      -      |LED lights to distract user
-18|      -      |Moves mechanical arm
-19|      -      |Erases the writing
-20|      -      |Music plays
+
+2. Mobility
+
+Step NO.| User Action |System Behavior
+
+-|-|-
+
+1|Instruct the device to move|Read the instruction
+-|      -                    |Move in the specified direction
+
+3.Erasing
+Step NO.| User Action |System Behavior
+-|-|-
+1|Writes on writing board|Senses the writing
+2|       -            |Sends information
+3|       -            |Erases the writing
+4|       -            |Music plays
+
+4. Scaring the user
+Step NO.| User Action |System Behavior
+-|-|-
+
+1|Writes on writing board|Senses the writing
+2|      -      |Sends information
+3|      -      |Scares user
+4|      -      |Erases the writing
+5|      -      |Music plays
+
+5. Irritate user
+
+Step NO.| User Action |System Behavior
+
+-|-|-
+
+1|Writes on writing board|Senses the writing
+2|      -      |Sends information
+3|      -      |Irritates user
+4|      -      |Erases the writing
+5|      -      |Music plays
 
 ## FUNCTIONAL TREE
 ![screenshot 3](https://user-images.githubusercontent.com/46931429/52682813-c59bc300-2f66-11e9-9a61-0e0c1ec8a6a5.png)
