@@ -45,7 +45,7 @@ Step NO.| User Action |System Behavior
 
 
 ## GLASS BOX
-![screenshot_20190213-002410_gallery](https://user-images.githubusercontent.com/46929704/52661029-0ffd4f80-2f27-11e9-9430-74cded0ecc68.jpg)
+![screenshot 5](https://user-images.githubusercontent.com/46931429/52683723-bbc78f00-2f69-11e9-9aa7-ff45c2222b5a.png)
 
 
 ## MORPHOLOGICAL CHART
