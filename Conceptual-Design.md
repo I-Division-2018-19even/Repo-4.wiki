@@ -10,9 +10,9 @@
 
 ## LIST OF MAIN FUNCTIONS
 1. Erasing
-2. Scaring the user
+2. Attracting the user's attention
 3. Irritating user
-4. Sense input(writing)
+4. Sensing input(writing)
 5. Mobility
 
 ## User Interaction
@@ -47,7 +47,7 @@ Step NO.| User Action |System Behavior
 -|-|-
 1|Writes on writing board|Senses the writing
 2|      -      |Sends information
-3|      -      |Scares user
+3|      -      |Attracts user's attention
 4|      -      |Erases the writing
 5|      -      |Music plays
 
