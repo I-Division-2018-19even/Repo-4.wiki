@@ -75,7 +75,3 @@ Data Interaction|1|0
 Spatial Interaction|0|1
 
 
-##Justification 
-|Design Idea No|Objective|Score Given|Justification
--|-|-|-|-
-1|Stress Relief|Datum|
