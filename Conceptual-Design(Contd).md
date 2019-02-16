@@ -1,7 +1,7 @@
 # Conceptual Design Continued
 
-## Assigned weightage for stated objectives
-Objectives|Weightage
+## Assigned weights for prioritized objectives
+Objective|Weightage
 -|-
 Stress Relief|10
 Entertainment|9
@@ -19,3 +19,57 @@ Ruggedness|5|Datum|0|0|0|0
 +Score|-|0|7|0|0|0
 -Score|-|0|17|17|7|15
 Total|-|0|-10|-17|-7|-15
+## Justification of PUGH Chart
+
+
+
+
+
+
+
+
+
+## Selected design
+
+
+## Clustering of functions and sub-functions into subsystem
+
+
+
+
+
+##  Identified list of sub systems
+
+SI. NO|Sub system name
+-|-
+1|Input sub system
+2|Distract sub system
+3|Erase sub system
+
+## Functional Tree v/s Component hierarchy
+
+
+
+## System Interaction details table
+
+
+### Sub system 1
+ |Sub system 2|Sub system 3
+-|-|-
+Energy Interaction|1|1
+Data interaction|1|1
+Spatial Interaction|0|0
+
+### Sub system 2
+ |Sub system 1|Sub system 3
+-|-|-
+Energy Interaction|1|0
+Data Interaction|1|0
+Spatial Interaction|0|1
+
+### Sub system 3
+ |Sub system 1|Sub system 2
+-|-|-
+Energy Interaction|1|0
+Data Interaction|1|0
+Spatial Interaction|0|1
