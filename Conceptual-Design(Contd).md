@@ -44,6 +44,22 @@ Entertainment|0|It is as entertaining as datum
 Safety|0|It is safe as datum
 Mobility|-7|It can not be easily moved
 Ruggedness|0|Same as datum
+### Design Idea NO. FOUR
+Objective|Score Given|Justification
+-|-|-
+Stress Relief|0|Because it relieves same amount of stress as datum 
+Entertainment|0|It is as entertaining as datum
+Safety|0|It is safe as datum
+Mobility|-7|It can not be easily moved
+Ruggedness|0|Same as datum
+### Design Idea NO. FIVE
+Objective|Score Given|Justification
+-|-|-
+Stress Relief|0|Because it relieves same amount of stress as datum 
+Entertainment|0|It is as entertaining as datum
+Safety|-8|It is not safe as datum
+Mobility|-7|It can not be easily moved
+Ruggedness|0|Same as datum
 
 
 
