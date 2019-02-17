@@ -20,7 +20,22 @@ Ruggedness|5|Datum|0|0|0|0
 -Score|-|0|17|17|7|15
 Total|-|0|-10|-17|-7|-15
 ## Justification of PUGH Chart
-
+### Design Idea NO. ONE
+Objective|Score Given|Justification
+-|-|-
+Stress Relief|0|Datum 
+Entertainment|0|Datum
+Safety|0|Datum
+Mobility|0|Datum
+Ruggedness|0|Datum
+### Design Idea NO. TWO
+Objective|Score Given|Justification
+-|-|-
+Stress Relief|0|Because it relieves same amount of stress as datum 
+Entertainment|-9|It is less entertaining when compared to datum
+Safety|-8|It ain't safe because of the klann linkage
+Mobility|7|It can be easily moved
+Ruggedness|0|Same as datum
 
 
 
