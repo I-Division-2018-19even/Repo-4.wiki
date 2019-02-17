@@ -56,6 +56,9 @@ Ruggedness|0|Same as datum
 ## Selected design
 The selected design is "Design Idea 1".
 
+![20190213_003659](https://user-images.githubusercontent.com/46929704/52910316-b3e65280-32bb-11e9-8957-6f4fddfcb5b3.jpg)
+
+
 ## Clustering of functions and sub-functions into subsystem
 
 
