@@ -54,7 +54,7 @@ Ruggedness|0|Same as datum
 
 
 ## Selected design
-
+The selected design is "Design Idea 1".
 
 ## Clustering of functions and sub-functions into subsystem
 
@@ -66,7 +66,7 @@ Ruggedness|0|Same as datum
 
 SI. NO|Sub system name
 -|-
-1|Input sub system
+1|User Interface sub system
 2|Distract sub system
 3|Erase sub system
 
