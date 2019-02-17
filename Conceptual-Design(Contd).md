@@ -13,7 +13,7 @@ Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|Des
 -|-|-|-|-|-|-
 Stress Relief|10|Datum|0|-|0|0
 Entertainment|9|Datum|-|0|0|0
-Safety|8|Datum|-|-|0|-
+Safety|8|Datum|-|0|0|-
 Mobility|7|Datum|+|-|-|-
 Ruggedness|5|Datum|0|0|0|0
 +Score|-|0|7|0|0|0
@@ -36,6 +36,15 @@ Entertainment|-9|It is less entertaining when compared to datum
 Safety|-8|It ain't safe because of the klann linkage
 Mobility|7|It can be easily moved
 Ruggedness|0|Same as datum
+### Design Idea NO. THREE
+Objective|Score Given|Justification
+-|-|-
+Stress Relief|-10|Because it scares user due to snake 
+Entertainment|0|It is as entertaining as datum
+Safety|0|It is safe as datum
+Mobility|-7|It can not be easily moved
+Ruggedness|0|Same as datum
+
 
 
 
