@@ -85,7 +85,7 @@ Step NO.| User Action |System Behavior
 
 
 ## Design 3
-![img-20190212-wa0001](https://user-images.githubusercontent.com/46929704/52662634-b9921000-2f2a-11e9-8e09-4d02499cb255.jpg)
+![screenshot 6](https://user-images.githubusercontent.com/46929704/52910607-e2662c80-32bf-11e9-8c39-ba66bf847346.png)
 
 ## Design 4
 ![20190213_003715](https://user-images.githubusercontent.com/46929704/52662251-cfeb9c00-2f29-11e9-939b-42b82fc0447c.jpg)
