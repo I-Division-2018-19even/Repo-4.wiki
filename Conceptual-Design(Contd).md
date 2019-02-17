@@ -54,21 +54,21 @@ SI. NO|Sub system name
 
 
 ### Sub system 1
- |Sub system 2|Sub system 3
+Sub system 1|Sub system 2|Sub system 3
 -|-|-
 Energy Interaction|1|1
 Data interaction|1|1
 Spatial Interaction|0|0
 
 ### Sub system 2
- |Sub system 1|Sub system 3
+Sub system 2|Sub system 1|Sub system 3
 -|-|-
 Energy Interaction|1|0
 Data Interaction|1|0
 Spatial Interaction|0|1
 
 ### Sub system 3
- |Sub system 1|Sub system 2
+ Sub system 3|Sub system 1|Sub system 2
 -|-|-
 Energy Interaction|1|0
 Data Interaction|1|0
