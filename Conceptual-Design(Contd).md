@@ -91,6 +91,7 @@ SI. NO|Sub system name
 ## Functional Tree v/s Component hierarchy
 
 
+![screenshot 14](https://user-images.githubusercontent.com/46931429/52940996-dcd71800-338d-11e9-94c7-4484b50c72ad.png)
 
 ## System Interaction details table
 
