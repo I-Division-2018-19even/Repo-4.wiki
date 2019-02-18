@@ -118,17 +118,17 @@ Data Interaction|1|0
 Spatial Interaction|0|1
 
 ### Explanation
-1. Between sub system 1 and sub system 2
+# 1. Between sub system 1 and sub system 2
 
 * Electrical energy is sent to sub system 2 from sub system 1
 * Information is sent from sensors in sub system 1 to sub system 2
 
-2. Between sub system 1 and sub system 3
+# 2. Between sub system 1 and sub system 3
 
 * Electrical energy is sent to sub system 3 from sub system 1
 * Information is sent from sensors in sub system 1 to sub system 3
 
-3. Between sub system 2 and sub system 3
+# 3. Between sub system 2 and sub system 3
 
 * Components of sub system 2 will be placed next to components of sub system 3
 
