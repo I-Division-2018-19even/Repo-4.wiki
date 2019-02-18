@@ -31,34 +31,34 @@ Ruggedness|0|Datum
 ### Design Idea NO. TWO
 Objective|Score Given|Justification
 -|-|-
-Stress Relief|0|Because it relieves same amount of stress as datum 
-Entertainment|-9|It is less entertaining when compared to datum
-Safety|-8|It ain't safe because of the klann linkage
-Mobility|7|It can be easily moved
+Stress Relief|0|Because it relieves same amount of stress as datum(both play music)
+Entertainment|-|It is less entertaining when compared to datum as datum has LED lights while this design has clapping mechanism which might be annoying. 
+Safety|-|It is less safe because of the klann linkage.
+Mobility|+|The klann linkage can cross obstacles too.
 Ruggedness|0|Same as datum
 ### Design Idea NO. THREE
 Objective|Score Given|Justification
 -|-|-
-Stress Relief|-10|Because it scares user due to snake 
-Entertainment|0|It is as entertaining as datum
-Safety|0|It is safe as datum
-Mobility|-7|It can not be easily moved
+Stress Relief|-|Because it scares user due to snake it is not as stress relieving.
+Entertainment|0|It is as entertaining as datum(both have LED lights)
+Safety|0|It is safe as datum.
+Mobility|-|The mechanism in datum can be easily controlled through bluetooth while trolley wheels provide less control to user.
 Ruggedness|0|Same as datum
 ### Design Idea NO. FOUR
 Objective|Score Given|Justification
 -|-|-
-Stress Relief|0|Because it relieves same amount of stress as datum 
-Entertainment|0|It is as entertaining as datum
-Safety|0|It is safe as datum
-Mobility|-7|It can not be easily moved
+Stress Relief|0|It relieves same amount of stress as datum(both play music)
+Entertainment|0|It is as entertaining as datum(both have LED lights)
+Safety|0|It is as safe as datum
+Mobility|-|The mechanism in datum can be easily controlled through bluetooth while wheels provide less control to user.
 Ruggedness|0|Same as datum
 ### Design Idea NO. FIVE
 Objective|Score Given|Justification
 -|-|-
-Stress Relief|0|Because it relieves same amount of stress as datum 
-Entertainment|0|It is as entertaining as datum
-Safety|-8|It is not safe as datum
-Mobility|-7|It can not be easily moved
+Stress Relief|0|Because it relieves same amount of stress as datum(both play music)
+Entertainment|0|It is as entertaining as datum(both have 
+Safety|-|It is not safe as datum(the pop out might harm user)
+Mobility|-|The mechanism in datum can be easily controlled through bluetooth while chair wheels provide less control to user.
 Ruggedness|0|Same as datum
 
 
