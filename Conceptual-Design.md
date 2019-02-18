@@ -78,7 +78,8 @@ Step NO.| User Action |System Behavior
 # Concept Designs
 
 ## Design 1
-![20190213_003659](https://user-images.githubusercontent.com/46929704/52661802-d3caee80-2f28-11e9-9ac0-7e7882f02ca0.jpg)
+
+![ayush utsav design](https://user-images.githubusercontent.com/46929704/52931234-b30ff800-3371-11e9-925d-0e0faacaa16c.png)
 
 ## Design 2
 ![screenshot 4](https://user-images.githubusercontent.com/46929704/52910380-b4cbb400-32bc-11e9-8cd8-e85ec8d43f48.png)
