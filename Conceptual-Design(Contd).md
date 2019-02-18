@@ -76,9 +76,7 @@ The selected design is "Design Idea 1".
 
 
 ## Clustering of functions and sub-functions into subsystem
-![a1](https://user-images.githubusercontent.com/46929704/52916490-1c5a2180-3306-11e9-809c-8e22c6440081.jpg)
-
-
+![872](https://user-images.githubusercontent.com/46947505/52932251-25cea280-3375-11e9-9670-a9539dda0ae5.png)
 
 
 
