@@ -117,7 +117,7 @@ Energy Interaction|1|0
 Data Interaction|1|0
 Spatial Interaction|0|1
 
-## Explanation
+## Explanation of interactions
 ### 1. Between sub system 1 and sub system 2
 
 * Electrical energy is sent to sub system 2 from sub system 1
