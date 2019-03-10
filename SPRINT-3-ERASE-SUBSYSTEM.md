@@ -1,9 +1,7 @@
 # ERASE SUBSYSTEM
 
 ## FLOW CHART
-![FLOW CHART 3](https://user-images.githubusercontent.com/46929704/54085112-dc63e880-435f-11e9-9b76-fd481707bd78.png)
-
-
+![FLOW CHART 3](https://user-images.githubusercontent.com/46929704/54085249-fef70100-4361-11e9-9c2b-1bb2bbfad149.png)
 
 
 ## BILL OF MATERIALS
