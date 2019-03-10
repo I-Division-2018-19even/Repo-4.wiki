@@ -13,6 +13,7 @@
 
 
 ## CIRCUIT DIAGRAM
+![circuit 1](https://user-images.githubusercontent.com/46929704/54086376-ea6d3580-436e-11e9-9317-cc122f383405.png)
 
 
 
