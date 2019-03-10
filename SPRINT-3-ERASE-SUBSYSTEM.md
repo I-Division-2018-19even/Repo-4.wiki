@@ -1,6 +1,7 @@
 # ERASE SUBSYSTEM
 
 ## FLOW CHART
+![FLOW CHART 3](https://user-images.githubusercontent.com/46929704/54085112-dc63e880-435f-11e9-9b76-fd481707bd78.png)
 
 
 
