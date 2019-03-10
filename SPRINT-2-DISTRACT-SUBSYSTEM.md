@@ -1,0 +1,19 @@
+# DISTRACT SUBSYSTEM
+
+## FLOW CHART
+
+
+
+
+## BILL OF MATERIALS
+
+
+
+
+
+## CIRCUIT DIAGRAM
+
+
+
+
+## 3D MODEL
