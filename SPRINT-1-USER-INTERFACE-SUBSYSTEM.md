@@ -13,7 +13,8 @@
 
 
 ## CIRCUIT DIAGRAM
-![circuit 1](https://user-images.githubusercontent.com/46929704/54086376-ea6d3580-436e-11e9-9317-cc122f383405.png)
+![appcomponents=97,10218,11061,197254,281909,811437](https://user-images.githubusercontent.com/46947505/54108773-da9f3100-4402-11e9-825b-c1a9823346eb.png)
+
 
 
 
