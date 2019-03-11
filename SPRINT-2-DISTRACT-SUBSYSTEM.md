@@ -20,3 +20,10 @@
 ## 3D MODEL
 
 ![Screenshot (40)](https://user-images.githubusercontent.com/46931429/54100818-6fdffc80-43e6-11e9-9603-9bb90b5bf3e7.png)
+
+
+
+
+
+![Screenshot (43)_LI](https://user-images.githubusercontent.com/46931429/54106754-25b64580-43fd-11e9-8f66-5ae561113f5d.jpg)
+
