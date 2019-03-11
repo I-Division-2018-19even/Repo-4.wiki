@@ -17,7 +17,7 @@
 7|Micro servo motor|Metal and copper wires|Tower pro MGS90S|3|-
 8|Jumper wires|Copper and plastic|500mm length|-|-
 9|Bluetooth connection|-|HC-05 module|1|-
-10|Battery|-|12 V|1|-
+10|Battery|-|12 V 1Ah|1|-
 11|Hinges|Aluminium|0.5 inch|3|welding
 12|nut|Metal|-|-|-
 13|bolt|Metal|-|-|-
