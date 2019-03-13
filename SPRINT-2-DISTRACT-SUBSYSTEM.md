@@ -19,7 +19,8 @@
 
 ## 3D MODEL
 
-![Screenshot (40)](https://user-images.githubusercontent.com/46931429/54100818-6fdffc80-43e6-11e9-9603-9bb90b5bf3e7.png)
+![Screenshot (48)](https://user-images.githubusercontent.com/46931429/54306124-b2742580-45ee-11e9-9ed1-4febc427cb04.png)
+
 
 
 
