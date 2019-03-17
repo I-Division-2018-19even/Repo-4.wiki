@@ -1,1 +1,7 @@
 # FLOW CHART
+![WhatsApp Image 2019-03-17 at 8 01 40 PM](https://user-images.githubusercontent.com/46947505/54494493-e017e200-4900-11e9-982d-ba7dd1675128.jpeg)
+# 3D MODEL
+# CIRCUIT DIAGRAM
+![WhatsApp Image 2019-03-17 at 8 02 08 PM](https://user-images.githubusercontent.com/46947505/54494519-1c4b4280-4901-11e9-9a72-2885e4571f91.jpeg)
+# BILL OF MATERIALS
+![WhatsApp Image 2019-03-17 at 8 02 09 PM](https://user-images.githubusercontent.com/46947505/54494526-32590300-4901-11e9-8914-0eb11c9f3396.jpeg)
