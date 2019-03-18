@@ -13,3 +13,7 @@
 
 ##  CIRCUIT DIAGRAM
 ![Screenshot (63)](https://user-images.githubusercontent.com/46931429/54519113-c40d5280-498b-11e9-8015-57150b8e21a1.png)
+
+## BILL OF MATERIALS
+![Screenshot (59)](https://user-images.githubusercontent.com/46931429/54520018-b6f16300-498d-11e9-8614-af28570138aa.png)
+
