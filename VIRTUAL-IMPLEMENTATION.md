@@ -8,7 +8,7 @@
 ![Screenshot (61)](https://user-images.githubusercontent.com/46931429/54495641-80730400-490b-11e9-90d2-0f704f6c8aa8.png)
 
 ### Open box representation
-![assembly 1](https://user-images.githubusercontent.com/46929704/54495710-5cfc8900-490c-11e9-98de-f0d5000dfbc0.png)
+![assembly2](https://user-images.githubusercontent.com/46929704/54515694-dd5dd100-4982-11e9-800e-66dc5fe80567.png)
 
 
 ##  CIRCUIT DIAGRAM
