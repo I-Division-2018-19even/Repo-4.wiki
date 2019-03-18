@@ -12,6 +12,4 @@
 
 
 ##  CIRCUIT DIAGRAM
-![WhatsApp Image 2019-03-17 at 8 02 08 PM](https://user-images.githubusercontent.com/46947505/54494519-1c4b4280-4901-11e9-9a72-2885e4571f91.jpeg)
-##  BILL OF MATERIALS
-![WhatsApp Image 2019-03-17 at 8 02 09 PM](https://user-images.githubusercontent.com/46947505/54494526-32590300-4901-11e9-8914-0eb11c9f3396.jpeg)
+![Screenshot (63)](https://user-images.githubusercontent.com/46931429/54519113-c40d5280-498b-11e9-8015-57150b8e21a1.png)
