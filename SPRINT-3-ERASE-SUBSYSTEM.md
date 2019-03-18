@@ -31,4 +31,4 @@
 
 
 ## 3D MODEL
-![3d model of robotic arm](https://user-images.githubusercontent.com/46929704/54085407-d07a2580-4363-11e9-8e7f-a29452368f30.png)
+![Screenshot (28)](https://user-images.githubusercontent.com/46929704/54517581-1c425580-4988-11e9-82b2-4a591c6caa91.png)
