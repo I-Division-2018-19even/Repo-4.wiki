@@ -13,7 +13,7 @@
 SI NO.|Question|Answer|Category
 -|-|-|-
 1|What is the purpose of the machine?|To relieve stress and entertain|Objective
-2|Should the machine be mobile or stationary?|Mobile|Objective
+2|Should the machine be mobile or stationary?|stationary|Objective
 3|Should it have any movable components?|Yes|Objective
 4|What age group do the targeted users belong to?|Above 22 years|Objective
 5|Will it would be fully automatic or require user interaction?|User interaction is required|Objective
@@ -22,7 +22,7 @@ SI NO.|Question|Answer|Category
 7|How long must be the working duration of the machine?|At least 3 hours|Constraint
 8|How many users are expected to use the machine at a time?|Only one user|Constraint
 9|Should the interaction between the user and the machine be continuous?|Yes |Function   
-10|The power supplied to the machine will be through electricity or by a battery?|Battery|Function
+10|The power supplied to the machine will be through electricity or by a battery?|electricity|Function
 
 
 ## Requirement table
