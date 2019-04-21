@@ -32,4 +32,5 @@
 
 
 ## 3D MODEL
-![Screenshot (28)](https://user-images.githubusercontent.com/46929704/54517581-1c425580-4988-11e9-82b2-4a591c6caa91.png)
+![wiper 3d model](https://user-images.githubusercontent.com/46929704/56473123-40f88400-6484-11e9-90fd-412584487230.png)
+
