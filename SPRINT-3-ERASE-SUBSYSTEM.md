@@ -1,7 +1,7 @@
 # ERASE SUBSYSTEM
 
 ## FLOW CHART
-![FLOW CHART 3](https://user-images.githubusercontent.com/46929704/54085249-fef70100-4361-11e9-9c2b-1bb2bbfad149.png)
+![ROBOTIC WIPER FLOW CHART](https://user-images.githubusercontent.com/46929704/56465810-1ecf1980-6424-11e9-8ebf-94ec6959cea0.png)
 
 
 ## BILL OF MATERIALS
