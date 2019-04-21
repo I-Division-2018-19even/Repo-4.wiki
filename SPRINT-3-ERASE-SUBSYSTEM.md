@@ -25,7 +25,8 @@
 
 
 ## CIRCUIT DIAGRAM
-![circuit 3](https://user-images.githubusercontent.com/46929704/54084327-38753f80-4355-11e9-9e34-11c8d0e040ef.png)
+![robotic wiper](https://user-images.githubusercontent.com/46929704/56465811-3a3a2480-6424-11e9-810d-daaf49984740.png)
+
 
 
 
