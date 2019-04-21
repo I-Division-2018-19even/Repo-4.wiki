@@ -26,5 +26,4 @@
 
 
 
-![Screenshot (43)_LI](https://user-images.githubusercontent.com/46931429/54106754-25b64580-43fd-11e9-8f66-5ae561113f5d.jpg)
 
