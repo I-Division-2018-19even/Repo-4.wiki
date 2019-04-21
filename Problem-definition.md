@@ -37,11 +37,11 @@ SI NO.|Observations from Lit. Survey|Requirements
 ## Pairwise Comparison Chart
 
 Objectives|Stress Relief|Entertainment|Safety|Rugged|Score
--|-|-|-|-|-|-
-Stress Relief|****|1|1|1|1|4
-Entertainment|0|****|1|1|1|3
-Safety|0|0|1|****|1|2
-Rugged|0|0|0|0|****|0
+-|-|-|-|-|-
+Stress Relief|****|1|1|1|3
+Entertainment|0|****|1|1|2
+Safety|0|0|****|1|1
+Rugged|0|0|0|****|0
 
 
 ## List of objectives
