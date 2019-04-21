@@ -5,7 +5,8 @@
 "Design an innovative useless machine which can be used as a stress reliever and also as an entertainment source which is safe and rugged. It should not exceed a weight of 3 kg with a size of less than 3 cubic feet and have a power backup of at least 3 hours. It can be used by only one user at a time. Also the cost of the machine should not exceed 4000 rupees. The machine should ask the user to complete some task and it should have a writing board for interaction.The machine should work on the power supplied to it by a battery and there should be continuous interaction between the user and the machine. Also it must have some additional features like playing music or an LED lighting system."
 
 ## BLACK BOX
-![capture](https://user-images.githubusercontent.com/46947505/52688082-bb83bf80-2f7a-11e9-82f3-7c103552ce4e.PNG)
+![black box](https://user-images.githubusercontent.com/46929704/56466036-75d6ed80-6428-11e9-885d-91506f50c9a8.png)
+
 
 
 ## LIST OF MAIN FUNCTIONS
