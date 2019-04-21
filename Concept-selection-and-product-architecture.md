@@ -13,11 +13,10 @@ Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|Des
 Stress Relief|10|Datum|0|-|0|0
 Entertainment|9|Datum|-|0|0|0
 Safety|8|Datum|-|0|0|-
-Mobility|7|Datum|+|-|-|-
-Ruggedness|5|Datum|0|0|0|0
-+Score|-|0|7|0|0|0
--Score|-|0|17|17|7|15
-Total|-|0|-10|-17|-7|-15
+Ruggedness|5|Datum|0|0|-|0
++Score|-|0|0|0|0|0
+-Score|-|0|17|10|5|8
+Total|-|0|-17|-10|-5|-8
 ## Justification of PUGH Chart
 ### Design Idea NO. ONE
 Objective|Score Given|Justification
