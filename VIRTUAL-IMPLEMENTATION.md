@@ -6,7 +6,8 @@
 ##  3D MODEL
 
 ### Closed box representation
-![Screenshot (61)](https://user-images.githubusercontent.com/46931429/54495641-80730400-490b-11e9-90d2-0f704f6c8aa8.png)
+![user interface 3d](https://user-images.githubusercontent.com/46929704/56473154-aba9bf80-6484-11e9-92fb-ded7b6f78c6a.png)
+
 
 ### Open box representation
 ![3d of virtual implementation](https://user-images.githubusercontent.com/46929704/56473135-69807e00-6484-11e9-87d9-cc530961f58d.png)
