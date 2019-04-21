@@ -2,7 +2,7 @@
 
 ## FLOW CHART
 
-![flow chart 2](https://user-images.githubusercontent.com/46929704/54085175-e5a18500-4360-11e9-937d-ebd4e8127044.jpg)
+![JOKER](https://user-images.githubusercontent.com/46929704/56465825-681f6900-6424-11e9-8198-dcc7f902ff98.png)
 
 
 ## BILL OF MATERIALS
