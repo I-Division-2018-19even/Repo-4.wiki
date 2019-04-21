@@ -96,7 +96,7 @@ Sub system 1|Sub system 2|Sub system 3
 Energy Interaction|1|1
 Material Interaction|0|0
 Data interaction|1|1
-Spatial Interaction|0|0
+Spatial Interaction|1|1
 
 ### Sub system 2
 Sub system 2|Sub system 1|Sub system 3
@@ -104,7 +104,7 @@ Sub system 2|Sub system 1|Sub system 3
 Energy Interaction|1|0
 Material Interaction|0|0
 Data Interaction|1|0
-Spatial Interaction|0|1
+Spatial Interaction|1|0
 
 ### Sub system 3
  Sub system 3|Sub system 1|Sub system 2
@@ -112,22 +112,21 @@ Spatial Interaction|0|1
 Energy Interaction|1|0
 Material Interaction|0|0
 Data Interaction|1|0
-Spatial Interaction|0|1
+Spatial Interaction|1|0
 
 ## Explanation of interactions
 ### 1. Between sub system 1 and sub system 2
 
 * Electrical energy is sent to sub system 2 from sub system 1
-* Information is sent from sensors in sub system 1 to sub system 2
+* Information is sent from sensor in sub system 1 to sub system 2
+* Components of sub system 1 and sub system 2 will be in contact with each other.
 
 ### 2. Between sub system 1 and sub system 3
 
 * Electrical energy is sent to sub system 3 from sub system 1
-* Information is sent from sensors in sub system 1 to sub system 3
+* Information is sent from sensor in sub system 1 to sub system 3
+* Components of sub system 1 and sub system 3 will be in contact with each other.
 
-### 3. Between sub system 2 and sub system 3
-
-* Components of sub system 2 will be placed next to components of sub system 3
 
 
 
