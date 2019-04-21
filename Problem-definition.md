@@ -36,11 +36,10 @@ SI NO.|Observations from Lit. Survey|Requirements
 5|Based on the stress caused in employees and how to relieve that stress|To distract them from their workload for some time while also entertaining them
 ## Pairwise Comparison Chart
 
-Objectives|Stress Relief|Entertainment|Mobility|Safety|Rugged|Score
+Objectives|Stress Relief|Entertainment|Safety|Rugged|Score
 -|-|-|-|-|-|-
 Stress Relief|****|1|1|1|1|4
 Entertainment|0|****|1|1|1|3
-Mobility|0|0|****|0|1|1
 Safety|0|0|1|****|1|2
 Rugged|0|0|0|0|****|0
 
