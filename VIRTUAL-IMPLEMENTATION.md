@@ -1,7 +1,8 @@
 # DARE TO WRITE MACHINE
 
 ## FLOW CHART
-![WhatsApp Image 2019-03-17 at 8 01 40 PM](https://user-images.githubusercontent.com/46947505/54494493-e017e200-4900-11e9-982d-ba7dd1675128.jpeg)
+![VIRTUAL IMPLEMENTATION](https://user-images.githubusercontent.com/46929704/56465771-35c13c00-6423-11e9-9633-b74f7900430f.png)
+
 ##  3D MODEL
 
 ### Closed box representation
