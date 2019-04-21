@@ -68,7 +68,8 @@ Step NO.| User Action |System Behavior
 
 
 ## GLASS BOX
-![capture](https://user-images.githubusercontent.com/46934784/52687307-42369d80-2f77-11e9-9064-99a3ec1e2e04.PNG)
+![glass box](https://user-images.githubusercontent.com/46929704/56466125-e03c5d80-6429-11e9-9e2c-c30c682edb37.png)
+
 
 
 
