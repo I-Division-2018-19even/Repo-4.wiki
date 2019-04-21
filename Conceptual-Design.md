@@ -14,7 +14,7 @@
 2. Attracting the user's attention
 3. Irritating user
 4. Sensing input(writing)
-5. Mobility
+
 
 ## User Interaction
 
@@ -63,7 +63,8 @@ Step NO.| User Action |System Behavior
 5|      -      |Music plays
 
 ## FUNCTIONAL TREE
-![capture 2](https://user-images.githubusercontent.com/46947505/52687419-d6086980-2f77-11e9-9d03-ed00360e33eb.PNG)
+![functional tree](https://user-images.githubusercontent.com/46929704/56466103-89368880-6429-11e9-9565-e4e26d5b4989.png)
+
 
 
 ## GLASS BOX
