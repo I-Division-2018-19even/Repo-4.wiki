@@ -49,26 +49,25 @@ Rugged|0|0|0|0|****|0
 1. The useless machine made must be stress relieving.
 2. The useless machine made must be entertaining.
 3. The useless machine must be harmless(No sharp edges or functions that can hurt people).
-4. The useless machine must be mobile(It can be moved or displaced from one place to other).
-5. The useless machine must be rugged(It must be made with components such that it has a long life).
+4. The useless machine must be rugged(It must be made with components such that it has a long life).
 
 ### Problem definition version 1.1
 
-Design an innovative useless machine which can be used as stress reliever and also  entertainment source which is safe,mobile and rugged. 
+Design an innovative useless machine which can be used as stress reliever and also  entertainment source which is safe and rugged. 
 
 
 
 ## List of constraints
 
 1. Cost of the machine cannot exceed 4000 rupees.
-2. It should have at least 3 hours battery backup.
+2. It should have at least 3 hours power backup.
 3. The weight of the useless machine should not exceed 3 kg.
 4. The size of the useless machine should be less than 3 cubic feet.
 5. The machine can engage only one user at a time.
  
 ### Problem definition version 1.2
 
-"Design an innovative useless machine which can be used as stress reliever and also  entertainment source which is safe,mobile and rugged.  It should not exceed a weight of 3 kg with a size of less than 3 cubic feet and it should have a battery backup of at least 3 hours. It can be used by only one user at a time. Also the cost of the machine should not exceed 4000 rupees."
+"Design an innovative useless machine which can be used as stress reliever and also  entertainment source which is safe and rugged.  It should not exceed a weight of 3 kg with a size of less than 3 cubic feet and it should have a power backup of at least 3 hours. It can be used by only one user at a time. Also the cost of the machine should not exceed 4000 rupees."
 
 
 
@@ -76,10 +75,10 @@ Design an innovative useless machine which can be used as stress reliever and al
 
 1. The machine should ask the user to complete some task.
 2. The machine should have a writing board for interaction.
-3. The machine should work on the power supplied by a battery.
+3. The machine should work on the power supplied by electricity.
 4. The machine should contain additional features like playing music or an LED lighting system.
 
 
 ### Problem definition version 1.3
 
-"Design an innovative useless machine which can be used as stress reliever and also  entertainment source which is safe,mobile and rugged. It should not exceed a weight of 3 kg with a size of less than 3 cubic feet and a battery backup of at least 3 hours. It can be used by only one user at a time. Also the cost of the machine should not exceed 4000 rupees. The machine should ask the user to complete some task and it should have a writing board for interaction.The machine should work on the power supplied to it by a battery and continuous interaction between the user and the machine. Also it must have some additional features like playing music or an LED lighting system."
+"Design an innovative useless machine which can be used as stress reliever and also  entertainment source which is safe and rugged. It should not exceed a weight of 3 kg with a size of less than 3 cubic feet and a power backup of at least 3 hours. It can be used by only one user at a time. Also the cost of the machine should not exceed 4000 rupees. The machine should ask the user to complete some task and it should have a writing board for interaction.The machine should work on the power supplied to it by electricity and continuous interaction between the user and the machine. Also it must have some additional features like playing music or an LED lighting system."
