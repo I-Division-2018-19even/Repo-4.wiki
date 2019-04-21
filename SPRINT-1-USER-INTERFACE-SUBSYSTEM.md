@@ -20,5 +20,6 @@
 
 ## 3D MODEL
 
-![Screenshot (61)](https://user-images.githubusercontent.com/46931429/54517530-f74de280-4987-11e9-8f2f-3b44be50bd85.png)
+![user interface 3d](https://user-images.githubusercontent.com/46929704/56473091-00990600-6484-11e9-8136-9db82718f986.png)
+
 
