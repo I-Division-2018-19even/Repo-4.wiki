@@ -9,7 +9,8 @@
 ![Screenshot (61)](https://user-images.githubusercontent.com/46931429/54495641-80730400-490b-11e9-90d2-0f704f6c8aa8.png)
 
 ### Open box representation
-![Screenshot (29)](https://user-images.githubusercontent.com/46929704/54519304-3847f600-498c-11e9-8828-51f2c844d77d.png)
+![3d of virtual implementation](https://user-images.githubusercontent.com/46929704/56473135-69807e00-6484-11e9-87d9-cc530961f58d.png)
+
 
 
 ##  CIRCUIT DIAGRAM
