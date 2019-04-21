@@ -16,3 +16,11 @@ Material Interaction|0|0
 Data interaction|1|1
 Spatial Interaction|1|1
 
+## Explanation of interactions
+### Between sub system 1 and sub system 2
+
+* Electrical energy is sent to sub system 2 from sub system 1
+* Information is sent from sensor in sub system 1 to sub system 2
+* Components of sub system 1 and sub system 2 will be in contact with each other.
+
+
