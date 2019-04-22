@@ -23,5 +23,7 @@ Spatial Interaction|1|0
 * Information is sent from sensor in sub system 1 to sub system 2
 * Components of sub system 1 and sub system 2 will be in contact with each other.
 
+## Built subsystem photo
 
+![Screenshot_20190422-105028_Gallery](https://user-images.githubusercontent.com/46929704/56484678-73d76200-64ee-11e9-8025-8ae591b0ed89.jpg)
 
