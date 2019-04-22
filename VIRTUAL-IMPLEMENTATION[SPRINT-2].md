@@ -6,9 +6,7 @@
 
 
 ## BILL OF MATERIALS
-![Screenshot (37)](https://user-images.githubusercontent.com/46931429/54100636-79b53000-43e5-11e9-924a-1f2a958d98d5.png)
-
-
+![Screenshot (69)](https://user-images.githubusercontent.com/46931429/56489539-ab023f00-64ff-11e9-9387-34dbe778378a.png)
 
 ## CIRCUIT DIAGRAM
 
