@@ -18,5 +18,4 @@
 ![virtual implementation circuit](https://user-images.githubusercontent.com/46929704/56465781-6a34f800-6423-11e9-92f1-8ff20c562924.png)
 
 ## BILL OF MATERIALS
-![Screenshot (59)](https://user-images.githubusercontent.com/46931429/54520018-b6f16300-498d-11e9-8614-af28570138aa.png)
-
+![Screenshot (65)](https://user-images.githubusercontent.com/46931429/56488226-6aa0c200-64fb-11e9-9ac0-8a7c3efd0012.png)
