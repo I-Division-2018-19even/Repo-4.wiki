@@ -5,9 +5,7 @@
 
 
 ## BILL OF MATERIALS
-![Capture](https://user-images.githubusercontent.com/46947505/54120491-d7fe0500-441d-11e9-8f3b-34b0ab8b4a10.PNG)
-
-
+![Screenshot (73)](https://user-images.githubusercontent.com/46931429/56490529-1dc0e980-6503-11e9-860c-5c1ca785fb77.png)
 
 
 
