@@ -26,4 +26,5 @@ Spatial Interaction|1|1
 
 ## Built subsystem photo
 
-![20190422_105334](https://user-images.githubusercontent.com/46929704/56484558-c401f480-64ed-11e9-9daf-9867bdeaa892.jpg)
+![20190422_105414](https://user-images.githubusercontent.com/46929704/56484901-67073e00-64ef-11e9-8165-e18be0e37001.jpg)
+
