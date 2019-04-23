@@ -82,7 +82,7 @@ Step NO.| User Action |System Behavior
 
 ## Design 1
 
-![ayush utsav design](https://user-images.githubusercontent.com/46929704/52931234-b30ff800-3371-11e9-925d-0e0faacaa16c.png)
+![ayush](https://user-images.githubusercontent.com/46929704/56594524-a1b1c900-660a-11e9-8548-1838141c9fd7.jpg)
 
 ## Design 2
 ![screenshot 4](https://user-images.githubusercontent.com/46929704/52910380-b4cbb400-32bc-11e9-8cd8-e85ec8d43f48.png)
