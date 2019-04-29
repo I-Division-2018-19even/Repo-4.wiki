@@ -4,7 +4,10 @@
 
 Part|Off-the shelf part or custom-made or hand crafted part|Type of Material|Fabrication process needed|Approximate time needed for fabrication
 -|-|-|-|-
-
+1)Outer Box|Hand made|Foam sheet|cutting and joining foam sheet to make a box|45 min
+2)Lid of the box|Hand made|Wood|cutting of wood to make the lid of the Joker box|15 min
+3)spring|Ready made|-|-|-
+4)Joker|Ready made|-|-|-
 
 ## Interaction aspect details after building (Template)
 
