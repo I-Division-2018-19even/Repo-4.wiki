@@ -4,7 +4,12 @@
 
 Part|Off-the shelf part or custom-made or hand crafted part|Type of Material|Fabrication process needed|Approximate time needed for fabrication
 -|-|-|-|-
-
+1)Base|Hand made|Wood|cutting of wood into desired rectangular shape for base and it's stand|120 min
+2)Writing board|Hand made|Acrylic sheet|cutting of acrylic sheet into desired shape for making outer layer of writing board|60 min
+3)Outer box|Hand made|Foam sheet|cutting of Foam sheet into rectangular shape for making sides and top of the outer box|60 min
+4)LCD display module|Ready made|-|-|-
+5)Thin speaker|Ready made|-|-|-
+6)LED|Ready made|-|-|-
 
 ## Interaction aspect details after building (Template)
 
