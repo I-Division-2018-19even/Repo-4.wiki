@@ -23,6 +23,13 @@ Spatial Interaction|1|0
 * Information is sent from sensor in sub system 1 to sub system 3
 * Components of sub system 1 and sub system 3 will be in contact with each other.
 
+## Functionality test 
+Functions|Planned Inputs|Test Procedure|Expected Outputs|Actual Outputs|pass/Fail
+-|-|-|-|-|-
+1)The Joker Should Pop up from the box|Write on the Board|The user writes on the board  and the joker pop up from the box|Joker Comes out of the Box|Joker Pop up from the box|pass
+2)The Joker should go back into the box|Stop writing on the Board|The user writes on the board  and the joker goes back inside the box|Joker goes inside the box|Joker goes back into the box|pass
+
+
 ## Built subsystem photo
 
 
