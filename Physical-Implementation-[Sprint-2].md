@@ -8,7 +8,7 @@ Part|Off-the shelf part or custom-made or hand crafted part|Type of Material|Fab
 2)Lid of the box|Hand made|Wood|cutting of wood to make the lid of the Joker box|15 min
 3)spring|Ready made|-|-|-
 4)Joker|Ready made|-|-|-
-
+5)L clamp|Off the shelf|Aluminium|Making base support for the pop out joker mechanism|10 min
 ## Interaction aspect details after building (Template)
 
 ### Sub system 3
