@@ -4,6 +4,10 @@
 
 Part|Off-the shelf part or custom-made or hand crafted part|Type of Material|Fabrication process needed|Approximate time needed for fabrication
 -|-|-|-|-
+1)Robotic wiper claw|Hand made|Foam sheet|cutting of highly thick foam sheet to make claws for robotic wiper|30 min
+2)Aluminium channels|Off the shelf|Aluminium|Making stand and base support for dc motors,rack & pinion and spur gears|45 min
+3)Spur and Rack & pinion gears|Ready made|Plastic|-|-
+4)sponge|Hand made|-|Cutting it and fitting it to robotic wiper for erasing|20 min
 
 
 ## Interaction aspect details after building (Template)
