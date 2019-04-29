@@ -26,11 +26,10 @@ Spatial Interaction|1|1
 ## Functionality test
 User Interface Sub system
 
-Functions	Planned Inputs	Test Procedure	Expected Outputs	Actual 
-Outputs	pass/Fail
-1)The Display Module should start displaying	Write on the Board	The user writes on the board  and the display turns on	Display should turn ON	Display Turns on	Pass
-2)The display Module should stop Displaying	Stop writing on the Board	The user stops writing on the board and the  display turns of	Display Should turn OFF	Display Turns of	Pass
-
+Functions | Planned Inputs |Test Procedure|Expected Outputs|Actual Outputs|pass/Fail
+-|-|-|-|-|-
+1)The Display Module should start displaying|Write on the Board|The user writes on the board  and the display turns on|Display should turn ON|Display Turns on|Pass
+2)The display Module should stop Displaying|Stop writing on the Board|The user stops writing on the board and the  display turns off|Display Should turn OFF|Display Turns off|Pass
 
 ## Built subsystem photo
 
