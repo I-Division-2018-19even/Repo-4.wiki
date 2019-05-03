@@ -79,8 +79,8 @@ The selected design is "Design Idea 1".
 SI. NO|Sub system name
 -|-
 1|User Interface sub system
-2|Distract sub system
-3|Erase sub system
+2|Erase sub system
+
 
 ## Functional Tree v/s Component hierarchy
 
@@ -99,15 +99,8 @@ Material Interaction|0|0
 Data interaction|1|1
 Spatial Interaction|1|1
 
-### Sub system 2
-Sub system 2|Sub system 1|Sub system 3
--|-|-
-Energy Interaction|1|0
-Material Interaction|0|0
-Data Interaction|1|0
-Spatial Interaction|1|0
 
-### Sub system 3
+### Sub system 2
  Sub system 3|Sub system 1|Sub system 2
 -|-|-
 Energy Interaction|1|0
@@ -116,13 +109,8 @@ Data Interaction|1|0
 Spatial Interaction|1|0
 
 ## Explanation of interactions
+
 ### 1. Between sub system 1 and sub system 2
-
-* Electrical energy is sent to sub system 2 from sub system 1
-* Information is sent from sensor in sub system 1 to sub system 2
-* Components of sub system 1 and sub system 2 will be in contact with each other.
-
-### 2. Between sub system 1 and sub system 3
 
 * Electrical energy is sent to sub system 3 from sub system 1
 * Information is sent from sensor in sub system 1 to sub system 3
