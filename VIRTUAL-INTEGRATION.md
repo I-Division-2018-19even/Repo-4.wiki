@@ -11,7 +11,8 @@
 
 
 ### Open box representation
-![3d of virtual implementation](https://user-images.githubusercontent.com/46929704/56473135-69807e00-6484-11e9-87d9-cc530961f58d.png)
+![open view](https://user-images.githubusercontent.com/46929704/57120872-cab42580-6d91-11e9-8791-2fb33173662b.png)
+
 
 
 
