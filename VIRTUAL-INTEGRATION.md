@@ -1,7 +1,8 @@
 # DARE TO WRITE MACHINE
 
 ## FLOW CHART
-![VIRTUAL IMPLEMENTATION](https://user-images.githubusercontent.com/46929704/56465771-35c13c00-6423-11e9-9633-b74f7900430f.png)
+![virtual integration](https://user-images.githubusercontent.com/46929704/57120823-76a94100-6d91-11e9-887c-93858094940e.png)
+
 
 ##  3D MODEL
 
