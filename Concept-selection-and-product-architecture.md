@@ -85,7 +85,8 @@ SI. NO|Sub system name
 ## Functional Tree v/s Component hierarchy
 
 
-![COMPONENT HIHERCHY](https://user-images.githubusercontent.com/46929704/56466808-4f1eb400-6434-11e9-9ff8-89bcb4ce314c.png)
+![component hiherchy](https://user-images.githubusercontent.com/46929704/57120157-fed91780-6d8c-11e9-9350-ae7bf67546b3.png)
+
 
 
 ## System Interaction details table
