@@ -17,7 +17,8 @@
 
 
 ##  CIRCUIT DIAGRAM
-![virtual implementation circuit](https://user-images.githubusercontent.com/46929704/56465781-6a34f800-6423-11e9-92f1-8ff20c562924.png)
+![final circuit](https://user-images.githubusercontent.com/46929704/57195293-6f8b5a00-6f6e-11e9-85ad-dc1358c5f7ad.png)
+
 
 ## BILL OF MATERIALS
 ![Screenshot (75)](https://user-images.githubusercontent.com/46931429/56490715-c3745880-6503-11e9-8ccd-0af0cf65c1b2.png)
