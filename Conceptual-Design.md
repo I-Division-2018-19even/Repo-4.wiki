@@ -75,7 +75,7 @@ Step NO.| User Action |System Behavior
 
 ## MORPHOLOGICAL CHART
 S.NO|FUNCTION|Means 1|Means 2|Means 3|Means 4|Means 5
--||-|-|-|-|-|-
+-|-|-|-|-|-|-
 1|Erasing|Robotic wiper|Robotic arm|Sliding duster mechanism|Sliding duster mechanism|Sprinkler mechanism
 2|Sensing|Ultrasonic sensor|Resistive or touch sensor|Digital sensor|IR sensor|Capacitive sensor
 3|Opening Door mechanism|Hinge door mechanism|Sliding door mechanism| -	|Flip Door mechanism|-
