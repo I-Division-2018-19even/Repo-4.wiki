@@ -39,7 +39,8 @@ Step NO.| User Action |System Behavior
 
 
 ## FUNCTIONAL TREE
-![functional tree](https://user-images.githubusercontent.com/46929704/56466103-89368880-6429-11e9-9565-e4e26d5b4989.png)
+![Screenshot (78)](https://user-images.githubusercontent.com/46931429/57211665-ba54b280-6ffe-11e9-9e11-82845fea9628.png)
+
 
 
 
