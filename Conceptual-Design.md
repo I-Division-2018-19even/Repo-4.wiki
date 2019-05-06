@@ -55,12 +55,12 @@ Step NO.| User Action |System Behavior
 ## MORPHOLOGICAL CHART
 S.NO|FUNCTION|Means 1|Means 2|Means 3|Means 4|Means 5
 -|-|-|-|-|-|-
-1|Erasing|Robotic wiper|Robotic arm|Sliding duster mechanism|Sliding duster mechanism|Sprinkler mechanism
+1|Erasing|Robotic wiper|Robotic arm|Sliding duster mechanism|Sprinkler mechanism
 2|Sensing|Ultrasonic sensor|Resistive or touch sensor|Digital sensor|IR sensor|Capacitive sensor
 3|Opening Door mechanism|Hinge door mechanism|Sliding door mechanism| -	|Flip Door mechanism|-
-4|Display|LCD display module|Resistive touch screen |Serial enabled LCD display|Graphic LCD Display|-	
+4|Display|LCD display module|Resistive touch screen|OLED display|LED Display|-	
 5|Sound|Thin speaker|Piezo speaker|Stereo speaker|-|-	
-       		
+ 
      
 
 # Concept Designs
