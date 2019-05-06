@@ -12,8 +12,8 @@
 ## LIST OF MAIN FUNCTIONS
 1. Erasing
 2. Attracting the user's attention
-3. Irritating user
-4. Sensing input(writing)
+3. Sensing input(writing)
+ 
 
 
 ## User Interaction
@@ -26,14 +26,8 @@ Step NO.| User Action |System Behavior
 2|       -            |Sends information
 3|       -            |Displays message
 
-2. Mobility
 
-Step NO.| User Action |System Behavior
--|-|-
-1|Instruct the device to move|Read the instruction
--|      -                    |Move in the specified direction
-
-3.Erasing
+2.Erasing
 
 Step NO.| User Action |System Behavior
 -|-|-
@@ -42,25 +36,7 @@ Step NO.| User Action |System Behavior
 3|       -            |Erases the writing
 4|       -            |Music plays
 
-4. Scaring the user
 
-Step NO.| User Action |System Behavior
--|-|-
-1|Writes on writing board|Senses the writing
-2|      -      |Sends information
-3|      -      |Attracts user's attention
-4|      -      |Erases the writing
-5|      -      |Music plays
-
-5. Irritate user
-
-Step NO.| User Action |System Behavior
--|-|-
-1|Writes on writing board|Senses the writing
-2|      -      |Sends information
-3|      -      |Irritates user
-4|      -      |Erases the writing
-5|      -      |Music plays
 
 ## FUNCTIONAL TREE
 ![functional tree](https://user-images.githubusercontent.com/46929704/56466103-89368880-6429-11e9-9565-e4e26d5b4989.png)
